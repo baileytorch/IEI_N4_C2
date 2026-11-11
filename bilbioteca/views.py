@@ -43,6 +43,12 @@ class BibliotecaListView(ListView):
     model = mo.Biblioteca
     template_name = 'biblioteca/biblioteca/lista_bibliotecas.html'
 
+class CrearBiblioteca(CreateView):
+    form_class = fo.FormularioBiblioteca
+    model = mo.Biblioteca
+    success_url = 'listado_bibliotecas'
+    template_name = 'biblioteca/biblioteca/crear_biblioteca.html'
+
 class AutorListView(ListView):
     model = mo.Autor
     template_name = 'biblioteca/autor/lista_autores.html'

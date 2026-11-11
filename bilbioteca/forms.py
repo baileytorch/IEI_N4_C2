@@ -1,6 +1,40 @@
 from django import forms
 from . import models as mo
 
+class FormularioBiblioteca(forms.ModelForm):
+    class Meta:
+        model = mo.Biblioteca
+        fields = ['nombre','web','correo','telefono','direccion']
+        widgets ={
+            'nombre':forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Nombre Biblioteca...',
+                    'type': 'text'
+                }
+            ),            
+            'web':forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Página Web Biblioteca...',
+                    'type': 'text'
+                }
+            ),
+            'correo':forms.EmailInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Correo contacto...',
+                    'type': 'email'
+                }
+            ),
+            'telefono':forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Teléfono contacto...',
+                    'type': 'text'
+                }
+            )
+        }
 
 class AutorForm(forms.ModelForm):
     class Meta:

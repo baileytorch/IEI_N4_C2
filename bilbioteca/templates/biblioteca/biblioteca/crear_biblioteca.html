@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+<title>Agregar Biblioteca</title>
+{% endblock %}
+
+{% block contenido %}
+<div class="row">
+    <div class="col">
+        <h3>Agregar Biblioteca</h3>
+    </div>
+</div>
+<br>
+
+<div class="row">
+    <form action="" method="post">
+        {% csrf_token %}
+        <div class="row">
+            <div class="col">
+                <label for="id_nombre" class="form-label">Nombre Biblioteca:</label>
+                {{ form.nombre }}
+            </div>
+        </div>
+        <br>
+        
+        <div class="row">
+            <div class="col">
+                <label for="id_web" class="form-label">Página Web:</label>
+                {{ form.web }}
+            </div>
+        </div>
+        <br>
+
+        <div class="row">
+            <div class="col">
+                <label for="id_correo" class="form-label">Correo Contacto:</label>
+                {{ form.correo }}
+            </div>
+
+            <div class="col">
+                <label for="id_telefono" class="form-label">Teléfono Contacto:</label>
+                {{ form.telefono }}
+            </div>
+        </div>
+        <br>
+
+        <div class="row">
+            <div class="col">
+                <button type="reset" class="btn btn-secondary">Cancelar</button>
+                <button type="submit" class="btn btn-primary">Guardar</button>
+            </div>
+        </div>
+    </form>
+</div>
+
+
+{% endblock %}
+
+{% block scritp %}
+<script>
+</script>
+{% endblock %}

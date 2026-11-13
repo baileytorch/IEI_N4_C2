@@ -15,6 +15,7 @@
 <div class="row">
     <form action="" method="post">
         {% csrf_token %}
+
         <div class="row">
             <div class="col">
                 <label for="id_nombre" class="form-label">Nombre Biblioteca:</label>
@@ -45,7 +46,7 @@
         <br>
 
         <div class="row">
-            <div class="col">
+            <div class="col d-flex justify-content-end gap-2">
                 <button type="reset" class="btn btn-secondary">Cancelar</button>
                 <button type="submit" class="btn btn-primary">Guardar</button>
             </div>

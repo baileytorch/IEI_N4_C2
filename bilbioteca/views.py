@@ -1,7 +1,8 @@
 from django.shortcuts import render
+from django.urls import reverse_lazy
 from django import forms
 from rest_framework import viewsets
-from django.views.generic import ListView, CreateView
+from django.views.generic import ListView, CreateView, UpdateView, DetailView, DeleteView
 
 from . import models as mo
 from . import serializer as ser
@@ -59,12 +60,27 @@ class AutorCreateView(CreateView):
     success_url = 'listado_autores'
     template_name = 'biblioteca/autor/crear_autor.html'
 
-class LibroListView(ListView):
+class ListadoLibros(ListView):
     model = mo.Libro
     template_name = 'biblioteca/libro/lista_libros.html'
     
-class LibroCreateView(CreateView):
+class CrearLibro(CreateView):
     form_class = fo.LibroForm
     model = mo.Libro
     success_url = 'listado_libros'
-    template_name = 'biblioteca/libro/crear_libro.html'
+    template_name = 'biblioteca/libro/formulario_libro.html'
+
+class ActualizarLibro(UpdateView):
+    form_class = fo.LibroForm
+    model = mo.Libro
+    success_url = reverse_lazy('listado_libros')
+    template_name = 'biblioteca/libro/formulario_libro.html'
+
+class DetalleLibro(DetailView):
+    model = mo.Libro
+    template_name = 'biblioteca/libro/detalle_libro.html'
+    
+class EliminarLibro(DeleteView):
+    model = mo.Libro
+    success_url = reverse_lazy('listado_libros')
+    template_name = 'biblioteca/libro/eliminar_libro.html'

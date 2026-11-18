@@ -29,8 +29,8 @@
                     <th>Páginas</th>
                     <th>Autor</th>
                     <th>Género</th>
-                    <th>Sinopsis</th>
                     <th>Habilitado</th>
+                    <th>Acciones</th>
                 </tr>
             </thead>
 
@@ -42,8 +42,15 @@
                     <td>{{ libro.paginas }}</td>
                     <td>{{ libro.autor.nombre }}</td>
                     <td>{{ libro.subgenero }}</td>
-                    <td>{% if libro.sinopsis is not None %}{{ libro.sinopsis }}{% else %}--{% endif %}</td>
                     <td>{% if libro.habilitado %}Habilitado{% else %}Deshabilitado{% endif %}</td>
+                    <td class="text-center align-middle">
+                        <a href="{% url 'actualizar_libro' libro.id %}" class="btn btn-success btn-sm"
+                            title="Editar {{libro.titulo}}"><i class="bi bi-pencil-fill"></i></a>
+                        <a href="{% url 'detalle_libro' libro.id %}" class="btn btn-info btn-sm"
+                            title="Editar {{libro.titulo}}"><i class="bi bi-eyeglasses"></i></a>
+                        <a href="{% url 'eliminar_libro' libro.id %}" class="btn btn-danger btn-sm"
+                            title="Eliminar {{libro.titulo}}"><i class="bi bi-trash3-fill"></i></a>
+                    </td>
                 </tr>
                 {% empty %}
                 <tr>
@@ -58,9 +65,9 @@
                     <th>Titulo</th>
                     <th>Páginas</th>
                     <th>Autor</th>
-                    <th>Género</th>
-                    <th>Sinopsis</th>
+                    <th>Género</th>>
                     <th>Habilitado</th>
+                    <th>Acciones</th>
                 </tr>
             </tfoot>
         </table>
@@ -73,7 +80,16 @@
 {% block scritp %}
 <script>
     window.onload = function () {
-        new DataTable('#libros');
+        $('#libros').DataTable({
+            columnDefs: [
+                {
+                    targets: -1,
+                    className: 'dt-body-center',
+                    orderable: false,
+                    searchable: false
+                }
+            ]
+        });
     }
 </script>
 {% endblock %}

@@ -50,6 +50,22 @@ class CrearBiblioteca(CreateView):
     success_url = 'listado_bibliotecas'
     template_name = 'biblioteca/biblioteca/crear_biblioteca.html'
 
+class ListadoCategorias(ListView):
+    model = mo.SubGenero
+    template_name = 'biblioteca/categoria/lista_categorias.html'
+
+class CrearCategoria(CreateView):
+    model = mo.SubGenero
+    form_class = fo.SubGeneroForm
+    success_url = 'listado_categorias'
+    template_name = 'biblioteca/categoria/formulario_categoria.html'
+
+class ActualizarCategoria(UpdateView):
+    model = mo.SubGenero
+    form_class = fo.SubGeneroForm
+    success_url = reverse_lazy('listado_categorias')
+    template_name = 'biblioteca/categoria/formulario_categoria.html'
+
 class AutorListView(ListView):
     model = mo.Autor
     template_name = 'biblioteca/autor/lista_autores.html'

@@ -18,6 +18,13 @@ urlpatterns = [
     path('bibliotecas/crear_biblioteca', views.CrearBiblioteca.as_view(), name='crear_biblioteca'),
     path('autores/listado_autores', views.AutorListView.as_view(), name='listado_autores'),
     path('autores/crear_autor', views.AutorCreateView.as_view(), name='crear_autor'),
+    
+    path('categorias/listado_categorias', views.ListadoCategorias.as_view(), name='listado_categorias'),
+    path('categorias/crear_categoria', views.CrearCategoria.as_view(), name='crear_categoria'),
+    path('categorias/<int:pk>/actualizar_categoria', views.ActualizarCategoria.as_view(), name='actualizar_categoria'),
+    path('categorias/<int:pk>/detalle_categoria', views.DetalleLibro.as_view(), name='detalle_categoria'),
+    path('categorias/<int:pk>/eliminar_categoria', views.EliminarLibro.as_view(), name='eliminar_categoria')
+    ,
     path('libros/listado_libros', views.ListadoLibros.as_view(), name='listado_libros'),
     path('libros/crear_libro', views.CrearLibro.as_view(), name='crear_libro'),
     path('libros/<int:pk>/actualizar_libro', views.ActualizarLibro.as_view(), name='actualizar_libro'),

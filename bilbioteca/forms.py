@@ -68,7 +68,7 @@ class AutorForm(forms.ModelForm):
                 }
             ),
             'fecha_nacimiento': forms.DateInput(
-                format='%d/%m/%Y',
+                format=["%d/%m/%Y"],
                 attrs={
                     'class': 'form-control',
                     'type': 'date',
@@ -76,7 +76,7 @@ class AutorForm(forms.ModelForm):
                 }
             ),
             'fecha_defuncion': forms.DateInput(
-                format='%d/%m/%Y',
+                format=["%d/%m/%Y"],
                 attrs={
                     'class': 'form-control',
                     'type': 'date',
@@ -94,6 +94,36 @@ class AutorForm(forms.ModelForm):
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.fields['nacionalidad'].empty_label = '-- Selecciona una opción --'
+
+class SubGeneroForm(forms.ModelForm):
+    class Meta:
+        model = mo.SubGenero
+        fields = [
+            'subgenero',
+            'descripcion',
+            'genero'
+        ]
+        widgets = {
+            'subgenero': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Género Literario...',
+                    'type': 'text'
+                }),
+            'descripcion': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Descripción...',
+                    'type': 'text'
+                }),
+            'genero': forms.Select(
+                attrs={
+                    'class': 'form-select'
+                })
+        }
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['genero'].empty_label = '-- Selecciona una opción --'
         
 class LibroForm(forms.ModelForm):
     class Meta:

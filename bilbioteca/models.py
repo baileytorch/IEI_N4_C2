@@ -1,4 +1,5 @@
 from django.db import models
+from django.contrib.auth.models import AbstractUser
 
 str_habilitado = "Habilitado"
 str_fecha_creacion = "Fecha Creación"
@@ -232,22 +233,20 @@ class Inventario(models.Model):
     class Meta:
         db_table_comment = "Copias de un libro disponibles para préstamos en biblioteca."
 
-class Usuario(models.Model):
-    nombre = models.CharField(str_nombre,max_length=150,null=False,blank=False)
+class Usuario(AbstractUser):
     rut = models.CharField("RUT",max_length=12,null=False,blank=False)
-    correo = models.EmailField(str_email,null=True,blank=True)
     telefono = models.CharField(str_telefono,max_length=15,null=True,blank=True)
     nacionalidad = models.ForeignKey(Pais,on_delete=models.CASCADE,null=True,blank=True)
     fecha_nacimiento = models.DateField(str_fecha_nac,null=False,blank=False)
-    contrasenia = models.CharField(max_length=128,null=True,blank=True)
     direccion = models.ForeignKey(Direccion,on_delete=models.CASCADE,null=True,blank=True)
-    biblioteca = models.ForeignKey(Biblioteca,on_delete=models.CASCADE,null=False,blank=False)
-    habilitado = models.BooleanField(str_habilitado,default=True,null=False,blank=False)
+    biblioteca = models.ForeignKey(Biblioteca,on_delete=models.CASCADE,null=False,blank=False,default=1)
     created_at = models.DateTimeField(str_fecha_creacion,auto_now_add=True)
     updated_at = models.DateTimeField(str_fecha_actualizacion,auto_now=True)
     
+    REQUIRED_FIELDS = ['first_name','last_name','rut','fecha_nacimiento','email','password']
+    
     def __str__(self):
-        return 'RUT: ' + self.rut + '\nNombre: ' + self.nombre
+        return f"{self.username} - {self.get_full_name()} {self.rut}"
     
     class Meta:
         db_table_comment = "Registro de usuarios de biblioteca."

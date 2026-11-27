@@ -1,4 +1,5 @@
 from django.contrib import admin
+from django.contrib.auth.admin import UserAdmin
 
 from .models import Pais
 from .models import Region
@@ -36,5 +37,5 @@ admin.site.register(Libro)
 admin.site.register(Estado)
 admin.site.register(Ubicacion)
 admin.site.register(Inventario)
-admin.site.register(Usuario)
+admin.site.register(Usuario, UserAdmin)
 admin.site.register(Prestamo)

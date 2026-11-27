@@ -1,5 +1,8 @@
 from django.shortcuts import render
 from django.urls import reverse_lazy
+from django.contrib.auth.decorators import login_required
+from django.contrib.auth.mixins import LoginRequiredMixin
+from rest_framework.authentication import SessionAuthentication
 from django import forms
 from rest_framework import viewsets
 from django.views.generic import ListView, CreateView, UpdateView, DetailView, DeleteView
@@ -8,7 +11,7 @@ from . import models as mo
 from . import serializer as ser
 from . import forms as fo
 
-# Create your views here.
+@login_required
 def inicio(request):
     return render(request,'inicio.html')
 
@@ -80,13 +83,13 @@ class ListadoLibros(ListView):
     model = mo.Libro
     template_name = 'biblioteca/libro/lista_libros.html'
     
-class CrearLibro(CreateView):
+class CrearLibro(LoginRequiredMixin,CreateView):
     form_class = fo.LibroForm
     model = mo.Libro
     success_url = 'listado_libros'
     template_name = 'biblioteca/libro/formulario_libro.html'
 
-class ActualizarLibro(UpdateView):
+class ActualizarLibro(LoginRequiredMixin,UpdateView):
     form_class = fo.LibroForm
     model = mo.Libro
     success_url = reverse_lazy('listado_libros')
@@ -96,7 +99,7 @@ class DetalleLibro(DetailView):
     model = mo.Libro
     template_name = 'biblioteca/libro/detalle_libro.html'
     
-class EliminarLibro(DeleteView):
+class EliminarLibro(LoginRequiredMixin,DeleteView):
     model = mo.Libro
     success_url = reverse_lazy('listado_libros')
     template_name = 'biblioteca/libro/eliminar_libro.html'

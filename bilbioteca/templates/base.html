@@ -48,6 +48,15 @@
                         <a class="nav-link" href="{% url 'listado_categorias' %}">Categorías</a>
                     </li>
                 </ul>
+
+                {% if request.user.is_authenticated %}
+                <form id="logout-form" action="{% url 'logout' %}" method="post" style="display: inline;">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn-secondary">Cerrar sesión <i class="bi bi-box-arrow-right"></i></button>
+                </form>
+                {% else %}
+                <a href="{% url 'login' %}" class="btn btn-secondary">Iniciar sesión</a>
+                {% endif %}
             </div>
         </div>
     </nav>

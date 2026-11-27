@@ -107,7 +107,16 @@ AUTH_PASSWORD_VALIDATORS = [
 
 LOGIN_REDIRECT_URL = '/'
 
+LOGOUT_REDIRECT_URL = "/"
+
 AUTH_USER_MODEL = 'bilbioteca.Usuario'
+
+SESSION_COOKIE_AGE = 3600
+
+SESSION_EXPIRE_AT_BROWSER_CLOSE = True
+
+SESSION_ENGINE = 'django.contrib.sessions.backends.db'
+
 
 
 # Internationalization

@@ -118,7 +118,6 @@ SESSION_EXPIRE_AT_BROWSER_CLOSE = True
 SESSION_ENGINE = 'django.contrib.sessions.backends.db'
 
 
-
 # Internationalization
 # https://docs.djangoproject.com/en/6.1/topics/i18n/
 

@@ -259,4 +259,3 @@ class Prestamo(models.Model):
     fecha_retorno = models.DateTimeField("Fecha Retorno",null=True,blank=True)
     class Meta:
         db_table_comment = "Registro de préstamo de libros en la biblioteca."
-

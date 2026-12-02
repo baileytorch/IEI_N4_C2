@@ -21,7 +21,7 @@ class PaisViewSet(viewsets.ModelViewSet):
 
 class PaisListView(ListView):
     model = mo.Pais
-    template_name = 'biblioteca/paises/lista_paises.html'
+    template_name = 'biblio_hub/paises/lista_paises.html'
 
 class RegionViewSet(viewsets.ModelViewSet):
     queryset = mo.Region.objects.all()
@@ -29,7 +29,7 @@ class RegionViewSet(viewsets.ModelViewSet):
 
 class RegionListView(ListView):
     model = mo.Region
-    template_name = 'biblioteca/regiones/lista_regiones.html'
+    template_name = 'biblio_hub/regiones/lista_regiones.html'
 
 class ProvinciaViewSet(viewsets.ModelViewSet):
     queryset = mo.Provincia.objects.all()
@@ -45,61 +45,61 @@ class DireccionViewSet(viewsets.ModelViewSet):
 
 class BibliotecaListView(ListView):
     model = mo.Biblioteca
-    template_name = 'biblioteca/biblioteca/lista_bibliotecas.html'
+    template_name = 'biblio_hub/biblioteca/lista_bibliotecas.html'
 
 class CrearBiblioteca(CreateView):
     form_class = fo.FormularioBiblioteca
     model = mo.Biblioteca
     success_url = 'listado_bibliotecas'
-    template_name = 'biblioteca/biblioteca/crear_biblioteca.html'
+    template_name = 'biblio_hub/biblioteca/crear_biblioteca.html'
 
 class ListadoCategorias(ListView):
     model = mo.SubGenero
-    template_name = 'biblioteca/categoria/lista_categorias.html'
+    template_name = 'biblio_hub/categoria/lista_categorias.html'
 
 class CrearCategoria(CreateView):
     model = mo.SubGenero
     form_class = fo.SubGeneroForm
     success_url = 'listado_categorias'
-    template_name = 'biblioteca/categoria/formulario_categoria.html'
+    template_name = 'biblio_hub/categoria/formulario_categoria.html'
 
 class ActualizarCategoria(UpdateView):
     model = mo.SubGenero
     form_class = fo.SubGeneroForm
     success_url = reverse_lazy('listado_categorias')
-    template_name = 'biblioteca/categoria/formulario_categoria.html'
+    template_name = 'biblio_hub/categoria/formulario_categoria.html'
 
 class AutorListView(ListView):
     model = mo.Autor
-    template_name = 'biblioteca/autor/lista_autores.html'
+    template_name = 'biblio_hub/autor/lista_autores.html'
     
 class AutorCreateView(CreateView):
     form_class = fo.AutorForm
     model = mo.Autor
     success_url = 'listado_autores'
-    template_name = 'biblioteca/autor/crear_autor.html'
+    template_name = 'biblio_hub/autor/crear_autor.html'
 
 class ListadoLibros(ListView):
     model = mo.Libro
-    template_name = 'biblioteca/libro/lista_libros.html'
+    template_name = 'biblio_hub/libro/lista_libros.html'
     
 class CrearLibro(LoginRequiredMixin,CreateView):
     form_class = fo.LibroForm
     model = mo.Libro
     success_url = 'listado_libros'
-    template_name = 'biblioteca/libro/formulario_libro.html'
+    template_name = 'biblio_hub/libro/formulario_libro.html'
 
 class ActualizarLibro(LoginRequiredMixin,UpdateView):
     form_class = fo.LibroForm
     model = mo.Libro
     success_url = reverse_lazy('listado_libros')
-    template_name = 'biblioteca/libro/formulario_libro.html'
+    template_name = 'biblio_hub/libro/formulario_libro.html'
 
 class DetalleLibro(DetailView):
     model = mo.Libro
-    template_name = 'biblioteca/libro/detalle_libro.html'
+    template_name = 'biblio_hub/libro/detalle_libro.html'
     
 class EliminarLibro(LoginRequiredMixin,DeleteView):
     model = mo.Libro
     success_url = reverse_lazy('listado_libros')
-    template_name = 'biblioteca/libro/eliminar_libro.html'
+    template_name = 'biblio_hub/libro/eliminar_libro.html'

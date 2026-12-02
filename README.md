@@ -445,6 +445,11 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
 
     Donde _"pk"_ es el campo _id_ generado de manera automática por Django y _fields_ serán los atributos de nuestro modelo.
 
+    Para cargar los datos en la tabla correspondiente, ejecutaremos el comando:
+      ```
+      python manage.py loaddata mi_data.json
+      ```
+
 13. **Desacoplar Datos Sensibles**
     
     Ahora que ya estamos trabajando con una DB externa, debemos usar credenciales para conectarnos a esta nueva DB. Cualquier credencial o dato sensible no debería existir en código, incluyendo la _'SECRET_KEY'_ de Django, por lo que debemos _DESACOPLAR_ esos datos y ponerlos en un archivo de ambiente.

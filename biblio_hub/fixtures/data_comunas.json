@@ -1,6 +1,6 @@
 [
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 1,
     "fields": {
       "codigo": "01101",
@@ -9,7 +9,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 2,
     "fields": {
       "codigo": "01107",
@@ -18,7 +18,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 3,
     "fields": {
       "codigo": "01401",
@@ -27,7 +27,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 4,
     "fields": {
       "codigo": "01402",
@@ -36,7 +36,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 5,
     "fields": {
       "codigo": "01403",
@@ -45,7 +45,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 6,
     "fields": {
       "codigo": "01404",
@@ -54,7 +54,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 7,
     "fields": {
       "codigo": "01405",
@@ -63,7 +63,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 8,
     "fields": {
       "codigo": "02101",
@@ -72,7 +72,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 9,
     "fields": {
       "codigo": "02102",
@@ -81,7 +81,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 10,
     "fields": {
       "codigo": "02103",
@@ -90,7 +90,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 11,
     "fields": {
       "codigo": "02104",
@@ -99,7 +99,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 12,
     "fields": {
       "codigo": "02201",
@@ -108,7 +108,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 13,
     "fields": {
       "codigo": "02202",
@@ -117,7 +117,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 14,
     "fields": {
       "codigo": "02203",
@@ -126,7 +126,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 15,
     "fields": {
       "codigo": "02301",
@@ -135,7 +135,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 16,
     "fields": {
       "codigo": "02302",
@@ -144,7 +144,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 17,
     "fields": {
       "codigo": "03101",
@@ -153,7 +153,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 18,
     "fields": {
       "codigo": "03102",
@@ -162,7 +162,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 19,
     "fields": {
       "codigo": "03103",
@@ -171,7 +171,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 20,
     "fields": {
       "codigo": "03201",
@@ -180,7 +180,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 21,
     "fields": {
       "codigo": "03202",
@@ -189,7 +189,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 22,
     "fields": {
       "codigo": "03301",
@@ -198,7 +198,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 23,
     "fields": {
       "codigo": "03302",
@@ -207,7 +207,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 24,
     "fields": {
       "codigo": "03303",
@@ -216,7 +216,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 25,
     "fields": {
       "codigo": "03304",
@@ -225,7 +225,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 26,
     "fields": {
       "codigo": "04101",
@@ -234,7 +234,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 27,
     "fields": {
       "codigo": "04102",
@@ -243,7 +243,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 28,
     "fields": {
       "codigo": "04103",
@@ -252,7 +252,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 29,
     "fields": {
       "codigo": "04104",
@@ -261,7 +261,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 30,
     "fields": {
       "codigo": "04105",
@@ -270,7 +270,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 31,
     "fields": {
       "codigo": "04106",
@@ -279,7 +279,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 32,
     "fields": {
       "codigo": "04201",
@@ -288,7 +288,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 33,
     "fields": {
       "codigo": "04202",
@@ -297,7 +297,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 34,
     "fields": {
       "codigo": "04203",
@@ -306,7 +306,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 35,
     "fields": {
       "codigo": "04204",
@@ -315,7 +315,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 36,
     "fields": {
       "codigo": "04301",
@@ -324,7 +324,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 37,
     "fields": {
       "codigo": "04302",
@@ -333,7 +333,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 38,
     "fields": {
       "codigo": "04303",
@@ -342,7 +342,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 39,
     "fields": {
       "codigo": "04304",
@@ -351,7 +351,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 40,
     "fields": {
       "codigo": "04305",
@@ -360,7 +360,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 41,
     "fields": {
       "codigo": "05101",
@@ -369,7 +369,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 42,
     "fields": {
       "codigo": "05102",
@@ -378,7 +378,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 43,
     "fields": {
       "codigo": "05103",
@@ -387,7 +387,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 44,
     "fields": {
       "codigo": "05104",
@@ -396,7 +396,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 45,
     "fields": {
       "codigo": "05105",
@@ -405,7 +405,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 46,
     "fields": {
       "codigo": "05107",
@@ -414,7 +414,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 47,
     "fields": {
       "codigo": "05109",
@@ -423,7 +423,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 48,
     "fields": {
       "codigo": "05201",
@@ -432,7 +432,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 49,
     "fields": {
       "codigo": "05301",
@@ -441,7 +441,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 50,
     "fields": {
       "codigo": "05302",
@@ -450,7 +450,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 51,
     "fields": {
       "codigo": "05303",
@@ -459,7 +459,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 52,
     "fields": {
       "codigo": "05304",
@@ -468,7 +468,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 53,
     "fields": {
       "codigo": "05401",
@@ -477,7 +477,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 54,
     "fields": {
       "codigo": "05402",
@@ -486,7 +486,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 55,
     "fields": {
       "codigo": "05403",
@@ -495,7 +495,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 56,
     "fields": {
       "codigo": "05404",
@@ -504,7 +504,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 57,
     "fields": {
       "codigo": "05405",
@@ -513,7 +513,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 58,
     "fields": {
       "codigo": "05501",
@@ -522,7 +522,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 59,
     "fields": {
       "codigo": "05502",
@@ -531,7 +531,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 60,
     "fields": {
       "codigo": "05503",
@@ -540,7 +540,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 61,
     "fields": {
       "codigo": "05504",
@@ -549,7 +549,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 62,
     "fields": {
       "codigo": "05506",
@@ -558,7 +558,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 63,
     "fields": {
       "codigo": "05601",
@@ -567,7 +567,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 64,
     "fields": {
       "codigo": "05602",
@@ -576,7 +576,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 65,
     "fields": {
       "codigo": "05603",
@@ -585,7 +585,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 66,
     "fields": {
       "codigo": "05604",
@@ -594,7 +594,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 67,
     "fields": {
       "codigo": "05605",
@@ -603,7 +603,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 68,
     "fields": {
       "codigo": "05606",
@@ -612,7 +612,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 69,
     "fields": {
       "codigo": "05701",
@@ -621,7 +621,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 70,
     "fields": {
       "codigo": "05702",
@@ -630,7 +630,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 71,
     "fields": {
       "codigo": "05703",
@@ -639,7 +639,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 72,
     "fields": {
       "codigo": "05704",
@@ -648,7 +648,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 73,
     "fields": {
       "codigo": "05705",
@@ -657,7 +657,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 74,
     "fields": {
       "codigo": "05706",
@@ -666,7 +666,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 75,
     "fields": {
       "codigo": "05801",
@@ -675,7 +675,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 76,
     "fields": {
       "codigo": "05802",
@@ -684,7 +684,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 77,
     "fields": {
       "codigo": "05803",
@@ -693,7 +693,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 78,
     "fields": {
       "codigo": "05804",
@@ -702,7 +702,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 79,
     "fields": {
       "codigo": "13101",
@@ -711,7 +711,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 80,
     "fields": {
       "codigo": "13102",
@@ -720,7 +720,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 81,
     "fields": {
       "codigo": "13103",
@@ -729,7 +729,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 82,
     "fields": {
       "codigo": "13104",
@@ -738,7 +738,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 83,
     "fields": {
       "codigo": "13105",
@@ -747,7 +747,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 84,
     "fields": {
       "codigo": "13106",
@@ -756,7 +756,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 85,
     "fields": {
       "codigo": "13107",
@@ -765,7 +765,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 86,
     "fields": {
       "codigo": "13108",
@@ -774,7 +774,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 87,
     "fields": {
       "codigo": "13109",
@@ -783,7 +783,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 88,
     "fields": {
       "codigo": "13110",
@@ -792,7 +792,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 89,
     "fields": {
       "codigo": "13111",
@@ -801,7 +801,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 90,
     "fields": {
       "codigo": "13112",
@@ -810,7 +810,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 91,
     "fields": {
       "codigo": "13113",
@@ -819,7 +819,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 92,
     "fields": {
       "codigo": "13114",
@@ -828,7 +828,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 93,
     "fields": {
       "codigo": "13115",
@@ -837,7 +837,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 94,
     "fields": {
       "codigo": "13116",
@@ -846,7 +846,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 95,
     "fields": {
       "codigo": "13117",
@@ -855,7 +855,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 96,
     "fields": {
       "codigo": "13118",
@@ -864,7 +864,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 97,
     "fields": {
       "codigo": "13119",
@@ -873,7 +873,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 98,
     "fields": {
       "codigo": "13120",
@@ -882,7 +882,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 99,
     "fields": {
       "codigo": "13121",
@@ -891,7 +891,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 100,
     "fields": {
       "codigo": "13122",
@@ -900,7 +900,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 101,
     "fields": {
       "codigo": "13123",
@@ -909,7 +909,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 102,
     "fields": {
       "codigo": "13124",
@@ -918,7 +918,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 103,
     "fields": {
       "codigo": "13125",
@@ -927,7 +927,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 104,
     "fields": {
       "codigo": "13126",
@@ -936,7 +936,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 105,
     "fields": {
       "codigo": "13127",
@@ -945,7 +945,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 106,
     "fields": {
       "codigo": "13128",
@@ -954,7 +954,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 107,
     "fields": {
       "codigo": "13129",
@@ -963,7 +963,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 108,
     "fields": {
       "codigo": "13130",
@@ -972,7 +972,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 109,
     "fields": {
       "codigo": "13131",
@@ -981,7 +981,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 110,
     "fields": {
       "codigo": "13132",
@@ -990,7 +990,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 111,
     "fields": {
       "codigo": "13201",
@@ -999,7 +999,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 112,
     "fields": {
       "codigo": "13202",
@@ -1008,7 +1008,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 113,
     "fields": {
       "codigo": "13203",
@@ -1017,7 +1017,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 114,
     "fields": {
       "codigo": "13301",
@@ -1026,7 +1026,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 115,
     "fields": {
       "codigo": "13302",
@@ -1035,7 +1035,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 116,
     "fields": {
       "codigo": "13303",
@@ -1044,7 +1044,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 117,
     "fields": {
       "codigo": "13401",
@@ -1053,7 +1053,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 118,
     "fields": {
       "codigo": "13402",
@@ -1062,7 +1062,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 119,
     "fields": {
       "codigo": "13403",
@@ -1071,7 +1071,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 120,
     "fields": {
       "codigo": "13404",
@@ -1080,7 +1080,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 121,
     "fields": {
       "codigo": "13501",
@@ -1089,7 +1089,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 122,
     "fields": {
       "codigo": "13502",
@@ -1098,7 +1098,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 123,
     "fields": {
       "codigo": "13503",
@@ -1107,7 +1107,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 124,
     "fields": {
       "codigo": "13504",
@@ -1116,7 +1116,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 125,
     "fields": {
       "codigo": "13505",
@@ -1125,7 +1125,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 126,
     "fields": {
       "codigo": "13601",
@@ -1134,7 +1134,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 127,
     "fields": {
       "codigo": "13602",
@@ -1143,7 +1143,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 128,
     "fields": {
       "codigo": "13603",
@@ -1152,7 +1152,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 129,
     "fields": {
       "codigo": "13604",
@@ -1161,7 +1161,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 130,
     "fields": {
       "codigo": "13605",
@@ -1170,7 +1170,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 131,
     "fields": {
       "codigo": "07306",
@@ -1179,7 +1179,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 132,
     "fields": {
       "codigo": "07307",
@@ -1188,7 +1188,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 133,
     "fields": {
       "codigo": "07308",
@@ -1197,7 +1197,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 134,
     "fields": {
       "codigo": "07309",
@@ -1206,7 +1206,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 135,
     "fields": {
       "codigo": "07401",
@@ -1215,7 +1215,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 136,
     "fields": {
       "codigo": "07402",
@@ -1224,7 +1224,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 137,
     "fields": {
       "codigo": "07403",
@@ -1233,7 +1233,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 138,
     "fields": {
       "codigo": "07404",
@@ -1242,7 +1242,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 139,
     "fields": {
       "codigo": "07405",
@@ -1251,7 +1251,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 140,
     "fields": {
       "codigo": "07406",
@@ -1260,7 +1260,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 141,
     "fields": {
       "codigo": "07407",
@@ -1269,7 +1269,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 142,
     "fields": {
       "codigo": "07408",
@@ -1278,7 +1278,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 143,
     "fields": {
       "codigo": "08101",
@@ -1287,7 +1287,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 144,
     "fields": {
       "codigo": "08102",
@@ -1296,7 +1296,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 145,
     "fields": {
       "codigo": "08103",
@@ -1305,7 +1305,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 146,
     "fields": {
       "codigo": "08104",
@@ -1314,7 +1314,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 147,
     "fields": {
       "codigo": "08105",
@@ -1323,7 +1323,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 148,
     "fields": {
       "codigo": "08106",
@@ -1332,7 +1332,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 149,
     "fields": {
       "codigo": "08107",
@@ -1341,7 +1341,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 150,
     "fields": {
       "codigo": "08108",
@@ -1350,7 +1350,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 151,
     "fields": {
       "codigo": "08109",
@@ -1359,7 +1359,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 152,
     "fields": {
       "codigo": "08110",
@@ -1368,7 +1368,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 153,
     "fields": {
       "codigo": "08111",
@@ -1377,7 +1377,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 154,
     "fields": {
       "codigo": "08112",
@@ -1386,7 +1386,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 155,
     "fields": {
       "codigo": "08201",
@@ -1395,7 +1395,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 156,
     "fields": {
       "codigo": "08202",
@@ -1404,7 +1404,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 157,
     "fields": {
       "codigo": "08203",
@@ -1413,7 +1413,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 158,
     "fields": {
       "codigo": "08204",
@@ -1422,7 +1422,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 159,
     "fields": {
       "codigo": "08205",
@@ -1431,7 +1431,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 160,
     "fields": {
       "codigo": "08206",
@@ -1440,7 +1440,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 161,
     "fields": {
       "codigo": "08207",
@@ -1449,7 +1449,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 162,
     "fields": {
       "codigo": "08301",
@@ -1458,7 +1458,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 163,
     "fields": {
       "codigo": "08302",
@@ -1467,7 +1467,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 164,
     "fields": {
       "codigo": "08303",
@@ -1476,7 +1476,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 165,
     "fields": {
       "codigo": "08304",
@@ -1485,7 +1485,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 166,
     "fields": {
       "codigo": "08305",
@@ -1494,7 +1494,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 167,
     "fields": {
       "codigo": "08306",
@@ -1503,7 +1503,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 168,
     "fields": {
       "codigo": "08307",
@@ -1512,7 +1512,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 169,
     "fields": {
       "codigo": "08308",
@@ -1521,7 +1521,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 170,
     "fields": {
       "codigo": "08309",
@@ -1530,7 +1530,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 171,
     "fields": {
       "codigo": "08310",
@@ -1539,7 +1539,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 172,
     "fields": {
       "codigo": "08311",
@@ -1548,7 +1548,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 173,
     "fields": {
       "codigo": "08312",
@@ -1557,7 +1557,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 174,
     "fields": {
       "codigo": "08313",
@@ -1566,7 +1566,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 175,
     "fields": {
       "codigo": "08314",
@@ -1575,7 +1575,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 176,
     "fields": {
       "codigo": "09101",
@@ -1584,7 +1584,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 177,
     "fields": {
       "codigo": "09102",
@@ -1593,7 +1593,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 178,
     "fields": {
       "codigo": "09103",
@@ -1602,7 +1602,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 179,
     "fields": {
       "codigo": "09104",
@@ -1611,7 +1611,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 180,
     "fields": {
       "codigo": "09105",
@@ -1620,7 +1620,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 181,
     "fields": {
       "codigo": "09106",
@@ -1629,7 +1629,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 182,
     "fields": {
       "codigo": "09107",
@@ -1638,7 +1638,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 183,
     "fields": {
       "codigo": "09108",
@@ -1647,7 +1647,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 184,
     "fields": {
       "codigo": "09109",
@@ -1656,7 +1656,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 185,
     "fields": {
       "codigo": "09110",
@@ -1665,7 +1665,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 186,
     "fields": {
       "codigo": "09111",
@@ -1674,7 +1674,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 187,
     "fields": {
       "codigo": "09112",
@@ -1683,7 +1683,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 188,
     "fields": {
       "codigo": "09113",
@@ -1692,7 +1692,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 189,
     "fields": {
       "codigo": "09114",
@@ -1701,7 +1701,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 190,
     "fields": {
       "codigo": "09115",
@@ -1710,7 +1710,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 191,
     "fields": {
       "codigo": "09116",
@@ -1719,7 +1719,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 192,
     "fields": {
       "codigo": "09117",
@@ -1728,7 +1728,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 193,
     "fields": {
       "codigo": "09118",
@@ -1737,7 +1737,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 194,
     "fields": {
       "codigo": "09119",
@@ -1746,7 +1746,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 195,
     "fields": {
       "codigo": "09120",
@@ -1755,7 +1755,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 196,
     "fields": {
       "codigo": "09121",
@@ -1764,7 +1764,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 197,
     "fields": {
       "codigo": "09201",
@@ -1773,7 +1773,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 198,
     "fields": {
       "codigo": "09202",
@@ -1782,7 +1782,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 199,
     "fields": {
       "codigo": "09203",
@@ -1791,7 +1791,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 200,
     "fields": {
       "codigo": "09204",
@@ -1800,7 +1800,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 201,
     "fields": {
       "codigo": "09205",
@@ -1809,7 +1809,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 202,
     "fields": {
       "codigo": "09206",
@@ -1818,7 +1818,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 203,
     "fields": {
       "codigo": "09208",
@@ -1827,7 +1827,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 204,
     "fields": {
       "codigo": "09209",
@@ -1836,7 +1836,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 205,
     "fields": {
       "codigo": "09210",
@@ -1845,7 +1845,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 206,
     "fields": {
       "codigo": "09211",
@@ -1854,7 +1854,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 207,
     "fields": {
       "codigo": "10101",
@@ -1863,7 +1863,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 208,
     "fields": {
       "codigo": "10102",
@@ -1872,7 +1872,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 209,
     "fields": {
       "codigo": "10103",
@@ -1881,7 +1881,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 210,
     "fields": {
       "codigo": "10104",
@@ -1890,7 +1890,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 211,
     "fields": {
       "codigo": "10105",
@@ -1899,7 +1899,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 212,
     "fields": {
       "codigo": "10106",
@@ -1908,7 +1908,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 213,
     "fields": {
       "codigo": "10107",
@@ -1917,7 +1917,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 214,
     "fields": {
       "codigo": "10108",
@@ -1926,7 +1926,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 215,
     "fields": {
       "codigo": "10109",
@@ -1935,7 +1935,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 216,
     "fields": {
       "codigo": "10201",
@@ -1944,7 +1944,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 217,
     "fields": {
       "codigo": "10202",
@@ -1953,7 +1953,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 218,
     "fields": {
       "codigo": "10203",
@@ -1962,7 +1962,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 219,
     "fields": {
       "codigo": "10204",
@@ -1971,7 +1971,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 220,
     "fields": {
       "codigo": "10205",
@@ -1980,7 +1980,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 221,
     "fields": {
       "codigo": "10206",
@@ -1989,7 +1989,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 222,
     "fields": {
       "codigo": "10207",
@@ -1998,7 +1998,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 223,
     "fields": {
       "codigo": "10208",
@@ -2007,7 +2007,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 224,
     "fields": {
       "codigo": "10209",
@@ -2016,7 +2016,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 225,
     "fields": {
       "codigo": "10210",
@@ -2025,7 +2025,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 226,
     "fields": {
       "codigo": "10301",
@@ -2034,7 +2034,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 227,
     "fields": {
       "codigo": "10302",
@@ -2043,7 +2043,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 228,
     "fields": {
       "codigo": "10303",
@@ -2052,7 +2052,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 229,
     "fields": {
       "codigo": "10304",
@@ -2061,7 +2061,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 230,
     "fields": {
       "codigo": "10305",
@@ -2070,7 +2070,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 231,
     "fields": {
       "codigo": "10306",
@@ -2079,7 +2079,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 232,
     "fields": {
       "codigo": "10307",
@@ -2088,7 +2088,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 233,
     "fields": {
       "codigo": "10401",
@@ -2097,7 +2097,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 234,
     "fields": {
       "codigo": "10402",
@@ -2106,7 +2106,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 235,
     "fields": {
       "codigo": "10403",
@@ -2115,7 +2115,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 236,
     "fields": {
       "codigo": "10404",
@@ -2124,7 +2124,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 237,
     "fields": {
       "codigo": "11101",
@@ -2133,7 +2133,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 238,
     "fields": {
       "codigo": "11102",
@@ -2142,7 +2142,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 239,
     "fields": {
       "codigo": "11201",
@@ -2151,7 +2151,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 240,
     "fields": {
       "codigo": "11202",
@@ -2160,7 +2160,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 241,
     "fields": {
       "codigo": "11203",
@@ -2169,7 +2169,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 242,
     "fields": {
       "codigo": "11301",
@@ -2178,7 +2178,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 243,
     "fields": {
       "codigo": "11302",
@@ -2187,7 +2187,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 244,
     "fields": {
       "codigo": "11303",
@@ -2196,7 +2196,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 245,
     "fields": {
       "codigo": "11401",
@@ -2205,7 +2205,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 246,
     "fields": {
       "codigo": "11402",
@@ -2214,7 +2214,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 247,
     "fields": {
       "codigo": "12101",
@@ -2223,7 +2223,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 248,
     "fields": {
       "codigo": "12102",
@@ -2232,7 +2232,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 249,
     "fields": {
       "codigo": "12103",
@@ -2241,7 +2241,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 250,
     "fields": {
       "codigo": "12104",
@@ -2250,7 +2250,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 251,
     "fields": {
       "codigo": "12201",
@@ -2259,7 +2259,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 252,
     "fields": {
       "codigo": "12202",
@@ -2268,7 +2268,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 253,
     "fields": {
       "codigo": "12301",
@@ -2277,7 +2277,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 254,
     "fields": {
       "codigo": "12302",
@@ -2286,7 +2286,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 255,
     "fields": {
       "codigo": "12303",
@@ -2295,7 +2295,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 256,
     "fields": {
       "codigo": "12401",
@@ -2304,7 +2304,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 257,
     "fields": {
       "codigo": "12402",
@@ -2313,7 +2313,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 258,
     "fields": {
       "codigo": "13101",
@@ -2322,7 +2322,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 259,
     "fields": {
       "codigo": "13102",
@@ -2331,7 +2331,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 260,
     "fields": {
       "codigo": "13103",
@@ -2340,7 +2340,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 261,
     "fields": {
       "codigo": "13104",
@@ -2349,7 +2349,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 262,
     "fields": {
       "codigo": "13105",
@@ -2358,7 +2358,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 263,
     "fields": {
       "codigo": "13106",
@@ -2367,7 +2367,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 264,
     "fields": {
       "codigo": "13107",
@@ -2376,7 +2376,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 265,
     "fields": {
       "codigo": "13108",
@@ -2385,7 +2385,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 266,
     "fields": {
       "codigo": "13109",
@@ -2394,7 +2394,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 267,
     "fields": {
       "codigo": "13110",
@@ -2403,7 +2403,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 268,
     "fields": {
       "codigo": "13111",
@@ -2412,7 +2412,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 269,
     "fields": {
       "codigo": "13112",
@@ -2421,7 +2421,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 270,
     "fields": {
       "codigo": "13113",
@@ -2430,7 +2430,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 271,
     "fields": {
       "codigo": "13114",
@@ -2439,7 +2439,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 272,
     "fields": {
       "codigo": "13115",
@@ -2448,7 +2448,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 273,
     "fields": {
       "codigo": "13116",
@@ -2457,7 +2457,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 274,
     "fields": {
       "codigo": "13117",
@@ -2466,7 +2466,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 275,
     "fields": {
       "codigo": "13118",
@@ -2475,7 +2475,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 276,
     "fields": {
       "codigo": "13119",
@@ -2484,7 +2484,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 277,
     "fields": {
       "codigo": "13120",
@@ -2493,7 +2493,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 278,
     "fields": {
       "codigo": "13121",
@@ -2502,7 +2502,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 279,
     "fields": {
       "codigo": "13122",
@@ -2511,7 +2511,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 280,
     "fields": {
       "codigo": "13123",
@@ -2520,7 +2520,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 281,
     "fields": {
       "codigo": "13124",
@@ -2529,7 +2529,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 282,
     "fields": {
       "codigo": "13125",
@@ -2538,7 +2538,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 283,
     "fields": {
       "codigo": "13126",
@@ -2547,7 +2547,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 284,
     "fields": {
       "codigo": "13127",
@@ -2556,7 +2556,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 285,
     "fields": {
       "codigo": "13128",
@@ -2565,7 +2565,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 286,
     "fields": {
       "codigo": "13129",
@@ -2574,7 +2574,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 287,
     "fields": {
       "codigo": "13130",
@@ -2583,7 +2583,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 288,
     "fields": {
       "codigo": "13131",
@@ -2592,7 +2592,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 289,
     "fields": {
       "codigo": "13132",
@@ -2601,7 +2601,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 290,
     "fields": {
       "codigo": "13201",
@@ -2610,7 +2610,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 291,
     "fields": {
       "codigo": "13202",
@@ -2619,7 +2619,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 292,
     "fields": {
       "codigo": "13203",
@@ -2628,7 +2628,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 293,
     "fields": {
       "codigo": "13301",
@@ -2637,7 +2637,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 294,
     "fields": {
       "codigo": "13302",
@@ -2646,7 +2646,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 295,
     "fields": {
       "codigo": "13303",
@@ -2655,7 +2655,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 296,
     "fields": {
       "codigo": "13401",
@@ -2664,7 +2664,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 297,
     "fields": {
       "codigo": "13402",
@@ -2673,7 +2673,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 298,
     "fields": {
       "codigo": "13403",
@@ -2682,7 +2682,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 299,
     "fields": {
       "codigo": "13404",
@@ -2691,7 +2691,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 300,
     "fields": {
       "codigo": "13501",
@@ -2700,7 +2700,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 301,
     "fields": {
       "codigo": "13502",
@@ -2709,7 +2709,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 302,
     "fields": {
       "codigo": "13503",
@@ -2718,7 +2718,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 303,
     "fields": {
       "codigo": "13504",
@@ -2727,7 +2727,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 304,
     "fields": {
       "codigo": "13505",
@@ -2736,7 +2736,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 305,
     "fields": {
       "codigo": "13601",
@@ -2745,7 +2745,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 306,
     "fields": {
       "codigo": "13602",
@@ -2754,7 +2754,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 307,
     "fields": {
       "codigo": "13603",
@@ -2763,7 +2763,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 308,
     "fields": {
       "codigo": "13604",
@@ -2772,7 +2772,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 309,
     "fields": {
       "codigo": "13605",
@@ -2781,7 +2781,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 310,
     "fields": {
       "codigo": "14101",
@@ -2790,7 +2790,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 311,
     "fields": {
       "codigo": "14102",
@@ -2799,7 +2799,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 312,
     "fields": {
       "codigo": "14103",
@@ -2808,7 +2808,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 313,
     "fields": {
       "codigo": "14104",
@@ -2817,7 +2817,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 314,
     "fields": {
       "codigo": "14105",
@@ -2826,7 +2826,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 315,
     "fields": {
       "codigo": "14106",
@@ -2835,7 +2835,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 316,
     "fields": {
       "codigo": "14107",
@@ -2844,7 +2844,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 317,
     "fields": {
       "codigo": "14108",
@@ -2853,7 +2853,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 318,
     "fields": {
       "codigo": "14201",
@@ -2862,7 +2862,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 319,
     "fields": {
       "codigo": "14202",
@@ -2871,7 +2871,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 320,
     "fields": {
       "codigo": "14203",
@@ -2880,7 +2880,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 321,
     "fields": {
       "codigo": "14204",
@@ -2889,7 +2889,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 322,
     "fields": {
       "codigo": "15101",
@@ -2898,7 +2898,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 323,
     "fields": {
       "codigo": "15102",
@@ -2907,7 +2907,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 324,
     "fields": {
       "codigo": "15201",
@@ -2916,7 +2916,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 325,
     "fields": {
       "codigo": "15202",
@@ -2925,7 +2925,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 326,
     "fields": {
       "codigo": "16101",
@@ -2934,7 +2934,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 327,
     "fields": {
       "codigo": "16102",
@@ -2943,7 +2943,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 328,
     "fields": {
       "codigo": "16103",
@@ -2952,7 +2952,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 329,
     "fields": {
       "codigo": "16104",
@@ -2961,7 +2961,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 330,
     "fields": {
       "codigo": "16105",
@@ -2970,7 +2970,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 331,
     "fields": {
       "codigo": "16106",
@@ -2979,7 +2979,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 332,
     "fields": {
       "codigo": "16107",
@@ -2988,7 +2988,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 333,
     "fields": {
       "codigo": "16108",
@@ -2997,7 +2997,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 334,
     "fields": {
       "codigo": "16109",
@@ -3006,7 +3006,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 335,
     "fields": {
       "codigo": "16201",
@@ -3015,7 +3015,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 336,
     "fields": {
       "codigo": "16202",
@@ -3024,7 +3024,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 337,
     "fields": {
       "codigo": "16203",
@@ -3033,7 +3033,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 338,
     "fields": {
       "codigo": "16204",
@@ -3042,7 +3042,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 339,
     "fields": {
       "codigo": "16205",
@@ -3051,7 +3051,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 340,
     "fields": {
       "codigo": "16206",
@@ -3060,7 +3060,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 341,
     "fields": {
       "codigo": "16207",
@@ -3069,7 +3069,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 342,
     "fields": {
       "codigo": "16301",
@@ -3078,7 +3078,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 343,
     "fields": {
       "codigo": "16302",
@@ -3087,7 +3087,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 344,
     "fields": {
       "codigo": "16303",
@@ -3096,7 +3096,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 345,
     "fields": {
       "codigo": "16304",
@@ -3105,7 +3105,7 @@
     }
   },
   {
-    "model": "bilbioteca.comuna",
+    "model": "biblio_hub.comuna",
     "pk": 346,
     "fields": {
       "codigo": "16305",

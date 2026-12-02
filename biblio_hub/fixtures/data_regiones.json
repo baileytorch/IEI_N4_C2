@@ -1,6 +1,6 @@
 [
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 1,
         "fields": {
             "codigo": "01",
@@ -8,7 +8,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 2,
         "fields": {
             "codigo": "02",
@@ -16,7 +16,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 3,
         "fields": {
             "codigo": "03",
@@ -24,7 +24,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 4,
         "fields": {
             "codigo": "04",
@@ -32,7 +32,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 5,
         "fields": {
             "codigo": "05",
@@ -40,7 +40,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 6,
         "fields": {
             "codigo": "06",
@@ -48,7 +48,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 7,
         "fields": {
             "codigo": "07",
@@ -56,7 +56,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 8,
         "fields": {
             "codigo": "08",
@@ -64,7 +64,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 9,
         "fields": {
             "codigo": "09",
@@ -72,7 +72,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 10,
         "fields": {
             "codigo": "10",
@@ -80,7 +80,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 11,
         "fields": {
             "codigo": "11",
@@ -88,7 +88,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 12,
         "fields": {
             "codigo": "12",
@@ -96,7 +96,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 13,
         "fields": {
             "codigo": "13",
@@ -104,7 +104,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 14,
         "fields": {
             "codigo": "14",
@@ -112,7 +112,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 15,
         "fields": {
             "codigo": "15",
@@ -120,7 +120,7 @@
         }
     },
     {
-        "model": "biblio_app.region",
+        "model": "biblio_hub.region",
         "pk": 16,
         "fields": {
             "codigo": "16",

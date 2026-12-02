@@ -1,6 +1,6 @@
 from django.urls import path, include
 from rest_framework import routers
-from bilbioteca import views
+from biblio_hub import views
 
 enrutador = routers.DefaultRouter()
 

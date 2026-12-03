@@ -30,6 +30,7 @@
                     <th>Correo Contacto</th>
                     <th>Teléfono</th>
                     <th>Habilitado</th>
+                    <th>Acciones</th>
                 </tr>
             </thead>
 
@@ -42,6 +43,14 @@
                     <td>{{ biblioteca.correo }}</td>
                     <td>{{ biblioteca.telefono }}</td>
                     <td>{% if biblioteca.habilitado %}Habilitado{% else %}Deshabilitado{% endif %}</td>
+                    <td class="text-center align-middle">
+                        <a href="{% url 'actualizar_biblioteca' biblioteca.id %}" class="btn btn-success btn-sm"
+                            title="Editar {{biblioteca.nombre}}"><i class="bi bi-pencil-fill"></i></a>
+                        <a href="{% url 'detalle_biblioteca' biblioteca.id %}" class="btn btn-info btn-sm"
+                            title="Detalle {{biblioteca.nombre}}"><i class="bi bi-eyeglasses"></i></a>
+                        <a href="{% url 'eliminar_biblioteca' biblioteca.id %}" class="btn btn-danger btn-sm"
+                            title="Eliminar {{biblioteca.nombre}}"><i class="bi bi-trash3-fill"></i></a>
+                    </td>
                 </tr>
                 {% empty %}
                 <tr>
@@ -58,6 +67,7 @@
                     <th>Correo Contacto</th>
                     <th>Teléfono</th>
                     <th>Habilitado</th>
+                    <th>Acciones</th>
                 </tr>
             </tfoot>
         </table>

@@ -1,33 +1,197 @@
 from django import forms
 from . import models as mo
 
+
+class FormularioPais(forms.ModelForm):
+    class Meta:
+        model = mo.Pais
+        fields = ['nombre', 'nacionalidad', 'iso_2', 'iso_3']
+        widgets = {
+            'nombre': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Nombre País...',
+                    'type': 'text'
+                }
+            ),
+            'nacionalidad': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Nacionalidad...',
+                    'type': 'text'
+                }
+            ),
+            'iso_2': forms.EmailInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'ISO 2...',
+                    'type': 'email'
+                }
+            ),
+            'iso_3': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'ISO 3...',
+                    'type': 'text'
+                }
+            )
+        }
+
+
+class FormularioRegion(forms.ModelForm):
+    class Meta:
+        model = mo.Region
+        fields = ['codigo', 'region']
+        widgets = {
+            'codigo': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Nombre Región...',
+                    'type': 'text'
+                }
+            ),
+            'region': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Código Región...',
+                    'type': 'text'
+                }
+            )
+        }
+
+
+class FormularioProvincia(forms.ModelForm):
+    class Meta:
+        model = mo.Provincia
+        fields = ['codigo', 'provincia', 'region']
+        widgets = {
+            'codigo': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Código Provincia...',
+                    'type': 'text'
+                }
+            ),
+            'provincia': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Nombre Provincia...',
+                    'type': 'text'
+                }
+            ),
+            'region': forms.Select(
+                attrs={
+                    'class': 'form-select'
+                }
+            ),
+        }
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['region'].empty_label = '-- Selecciona una opción --'
+
+
+class FormularioComuna(forms.ModelForm):
+    class Meta:
+        model = mo.Comuna
+        fields = ['codigo', 'comuna', 'provincia']
+        widgets = {
+            'codigo': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Código Comuna...',
+                    'type': 'text'
+                }
+            ),
+            'comuna': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Nombre Comuna...',
+                    'type': 'text'
+                }
+            ),
+            'provincia': forms.Select(
+                attrs={
+                    'class': 'form-select'
+                }
+            ),
+        }
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['provincia'].empty_label = '-- Selecciona una opción --'
+
+
+class FormularioDireccion(forms.ModelForm):
+    class Meta:
+        model = mo.Direccion
+        fields = [
+            'comuna',
+            'calle',
+            'numero',
+            'departamento'
+        ]
+        widgets = {
+            'comuna': forms.Select(
+                attrs={
+                    'class': 'form-select'
+                }
+            ),
+            'calle': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Calle...',
+                    'type': 'text'
+                }
+            ),
+            'numero': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Número...',
+                    'type': 'text'
+                }
+            ),
+            'departamento': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Departamento/Oficina...',
+                    'type': 'text'
+                }
+            ),
+        }
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields['comuna'].empty_label = '-- Selecciona una opción --'
+
+
 class FormularioBiblioteca(forms.ModelForm):
     class Meta:
         model = mo.Biblioteca
-        fields = ['nombre','web','correo','telefono','direccion']
-        widgets ={
-            'nombre':forms.TextInput(
+        fields = ['nombre', 'web', 'correo', 'telefono']
+        widgets = {
+            'nombre': forms.TextInput(
                 attrs={
                     'class': 'form-control',
                     'placeholder': 'Nombre Biblioteca...',
                     'type': 'text'
                 }
-            ),            
-            'web':forms.TextInput(
+            ),
+            'web': forms.TextInput(
                 attrs={
                     'class': 'form-control',
                     'placeholder': 'Página Web Biblioteca...',
                     'type': 'text'
                 }
             ),
-            'correo':forms.EmailInput(
+            'correo': forms.EmailInput(
                 attrs={
                     'class': 'form-control',
                     'placeholder': 'Correo contacto...',
                     'type': 'email'
                 }
             ),
-            'telefono':forms.TextInput(
+            'telefono': forms.TextInput(
                 attrs={
                     'class': 'form-control',
                     'placeholder': 'Teléfono contacto...',
@@ -36,7 +200,8 @@ class FormularioBiblioteca(forms.ModelForm):
             )
         }
 
-class AutorForm(forms.ModelForm):
+
+class FormularioAutor(forms.ModelForm):
     class Meta:
         model = mo.Autor
         fields = [
@@ -95,6 +260,7 @@ class AutorForm(forms.ModelForm):
         super().__init__(*args, **kwargs)
         self.fields['nacionalidad'].empty_label = '-- Selecciona una opción --'
 
+
 class SubGeneroForm(forms.ModelForm):
     class Meta:
         model = mo.SubGenero
@@ -121,10 +287,12 @@ class SubGeneroForm(forms.ModelForm):
                     'class': 'form-select'
                 })
         }
+
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.fields['genero'].empty_label = '-- Selecciona una opción --'
-        
+
+
 class LibroForm(forms.ModelForm):
     class Meta:
         model = mo.Libro

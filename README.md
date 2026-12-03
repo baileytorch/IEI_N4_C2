@@ -1096,3 +1096,5 @@ Si se necesita aplicar el mismo formato de fecha en toda la aplicación, debemos
         'DATE_INPUT_FORMATS': ['%d-%m-%Y'],
     }
     ```
+
+---

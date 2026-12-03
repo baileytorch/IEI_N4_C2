@@ -1,105 +1,343 @@
+from django.db import transaction
 from django.shortcuts import render
 from django.urls import reverse_lazy
 from django.contrib.auth.decorators import login_required
-from django.contrib.auth.mixins import LoginRequiredMixin
-from rest_framework.authentication import SessionAuthentication
-from django import forms
-from rest_framework import viewsets
+# from django.contrib.auth.mixins import LoginRequiredMixin
+# from rest_framework.authentication import SessionAuthentication
 from django.views.generic import ListView, CreateView, UpdateView, DetailView, DeleteView
 
 from . import models as mo
-from . import serializer as ser
 from . import forms as fo
+
 
 @login_required
 def inicio(request):
-    return render(request,'inicio.html')
+    return render(request, 'inicio.html')
 
-class PaisViewSet(viewsets.ModelViewSet):
-    queryset = mo.Pais.objects.all()
-    serializer_class = ser.PaisSerializer
 
-class PaisListView(ListView):
+class ListadoPaises(ListView):
     model = mo.Pais
-    template_name = 'biblio_hub/paises/lista_paises.html'
+    template_name = 'biblio_hub/pais/lista_paises.html'
 
-class RegionViewSet(viewsets.ModelViewSet):
-    queryset = mo.Region.objects.all()
-    serializer_class = ser.RegionSerializer
 
-class RegionListView(ListView):
+# class CrearPais(LoginRequiredMixin, CreateView):
+class CrearPais(CreateView):
+    model = mo.Pais
+    form_class = fo.FormularioPais
+    template_name = 'biblio_hub/pais/formulario_pais.html'
+    success_url = 'listado_paises'
+
+
+# class ActualizarPais(LoginRequiredMixin, UpdateView):
+class ActualizarPais(UpdateView):
+    model = mo.Pais
+    form_class = fo.FormularioPais
+    template_name = 'biblio_hub/pais/formulario_pais.html'
+    success_url = reverse_lazy('listado_paises')
+
+
+class DetallePais(DetailView):
+    model = mo.Pais
+    template_name = 'biblio_hub/pais/detalle_pais.html'
+
+
+# class EliminarPais(LoginRequiredMixin, DeleteView):
+class EliminarPais(DeleteView):
+    model = mo.Pais
+    template_name = 'biblio_hub/pais/eliminar_pais.html'
+    success_url = reverse_lazy('listado_paises')
+
+
+class ListadoRegiones(ListView):
     model = mo.Region
-    template_name = 'biblio_hub/regiones/lista_regiones.html'
+    template_name = 'biblio_hub/region/lista_regiones.html'
 
-class ProvinciaViewSet(viewsets.ModelViewSet):
-    queryset = mo.Provincia.objects.all()
-    serializer_class = ser.ProvinciaSerializer
 
-class ComunaViewSet(viewsets.ModelViewSet):
-    queryset = mo.Comuna.objects.all()
-    serializer_class = ser.ComunaSerializer
+# class CrearRegion(LoginRequiredMixin, CreateView):
+class CrearRegion(CreateView):
+    model = mo.Region
+    form_class = fo.FormularioRegion
+    template_name = 'biblio_hub/region/formulario_region.html'
+    success_url = 'listado_regiones'
 
-class DireccionViewSet(viewsets.ModelViewSet):
-    queryset = mo.Direccion.objects.all()
-    serializer_class = ser.DireccionSerializer
 
-class BibliotecaListView(ListView):
+# class ActualizarRegion(LoginRequiredMixin, UpdateView):
+class ActualizarRegion(UpdateView):
+    model = mo.Region
+    form_class = fo.FormularioRegion
+    template_name = 'biblio_hub/region/formulario_region.html'
+    success_url = reverse_lazy('listado_regiones')
+
+
+class DetalleRegion(DetailView):
+    model = mo.Region
+    template_name = 'biblio_hub/region/detalle_region.html'
+
+
+# class EliminarRegion(LoginRequiredMixin, DeleteView):
+class EliminarRegion(DeleteView):
+    model = mo.Region
+    template_name = 'biblio_hub/region/eliminar_region.html'
+    success_url = reverse_lazy('listado_regiones')
+
+
+class ListadoProvincias(ListView):
+    model = mo.Provincia
+    template_name = 'biblio_hub/provincia/lista_provincias.html'
+
+
+# class CrearProvincia(LoginRequiredMixin, CreateView):
+class CrearProvincia(CreateView):
+    model = mo.Provincia
+    form_class = fo.FormularioProvincia
+    template_name = 'biblio_hub/provincia/formulario_provincia.html'
+    success_url = 'listado_provincias'
+
+
+# class ActualizarProvincia(LoginRequiredMixin, UpdateView):
+class ActualizarProvincia(UpdateView):
+    model = mo.Provincia
+    form_class = fo.FormularioProvincia
+    template_name = 'biblio_hub/provincia/formulario_provincia.html'
+    success_url = reverse_lazy('listado_provincias')
+
+
+class DetalleProvincia(DetailView):
+    model = mo.Provincia
+    template_name = 'biblio_hub/provincia/detalle_provincia.html'
+
+
+# class EliminarProvincia(LoginRequiredMixin, DeleteView):
+class EliminarProvincia(DeleteView):
+    model = mo.Provincia
+    template_name = 'biblio_hub/provincia/eliminar_provincia.html'
+    success_url = reverse_lazy('listado_provincias')
+
+
+class ListadoComunas(ListView):
+    model = mo.Comuna
+    template_name = 'biblio_hub/comuna/lista_comunas.html'
+
+
+# class CrearComuna(LoginRequiredMixin, CreateView):
+class CrearComuna(CreateView):
+    model = mo.Comuna
+    form_class = fo.FormularioComuna
+    template_name = 'biblio_hub/comuna/formulario_comuna.html'
+    success_url = 'listado_comunas'
+
+
+# class ActualizarComuna(LoginRequiredMixin, UpdateView):
+class ActualizarComuna(UpdateView):
+    model = mo.Comuna
+    form_class = fo.FormularioComuna
+    template_name = 'biblio_hub/comuna/formulario_comuna.html'
+    success_url = reverse_lazy('listado_comunas')
+
+
+class DetalleComuna(DetailView):
+    model = mo.Comuna
+    template_name = 'biblio_hub/comuna/detalle_comuna.html'
+
+
+# class EliminarComuna(LoginRequiredMixin, DeleteView):
+class EliminarComuna(DeleteView):
+    model = mo.Comuna
+    template_name = 'biblio_hub/comuna/eliminar_comuna.html'
+    success_url = reverse_lazy('listado_comunas')
+
+
+class ListadoDirecciones(ListView):
+    model = mo.Direccion
+    template_name = 'biblio_hub/direccion/lista_direcciones.html'
+
+
+# class CrearDireccion(LoginRequiredMixin, CreateView):
+class CrearDireccion(CreateView):
+    model = mo.Direccion
+    form_class = fo.FormularioDireccion
+    template_name = 'biblio_hub/direccion/formulario_direccion.html'
+    success_url = 'listado_direcciones'
+
+
+# class ActualizarDireccion(LoginRequiredMixin, UpdateView):
+class ActualizarDireccion(UpdateView):
+    model = mo.Direccion
+    form_class = fo.FormularioDireccion
+    template_name = 'biblio_hub/direccion/formulario_direccion.html'
+    success_url = reverse_lazy('listado_direcciones')
+
+
+class DetalleDireccion(DetailView):
+    model = mo.Direccion
+    template_name = 'biblio_hub/direccion/detalle_direccion.html'
+
+
+# class EliminarDireccion(LoginRequiredMixin, DeleteView):
+class EliminarDireccion(DeleteView):
+    model = mo.Direccion
+    template_name = 'biblio_hub/direccion/eliminar_direccion.html'
+    success_url = reverse_lazy('listado_direcciones')
+
+
+class ListadoBibliotecas(ListView):
     model = mo.Biblioteca
     template_name = 'biblio_hub/biblioteca/lista_bibliotecas.html'
 
+
 class CrearBiblioteca(CreateView):
-    form_class = fo.FormularioBiblioteca
     model = mo.Biblioteca
+    form_class = fo.FormularioBiblioteca
+    template_name = 'biblio_hub/biblioteca/formulario_biblioteca.html'
     success_url = 'listado_bibliotecas'
-    template_name = 'biblio_hub/biblioteca/crear_biblioteca.html'
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        if self.request.POST:
+            context['direccion_form'] = fo.FormularioDireccion(
+                self.request.POST, prefix='dir')
+        else:
+            context['direccion_form'] = fo.FormularioDireccion(prefix='dir')
+        return context
+
+    def form_valid(self, form):
+        context = self.get_context_data()
+        direccion_form = context['direccion_form']
+
+        if direccion_form.is_valid():
+            with transaction.atomic():
+                direccion = direccion_form.save()
+                form.instance.direccion = direccion
+                return super().form_valid(form)
+        else:
+            return self.render_to_response(self.get_context_data(form=form))
+
+
+# class ActualizarBiblioteca(LoginRequiredMixin, UpdateView):
+class ActualizarBiblioteca(UpdateView):
+    model = mo.Biblioteca
+    form_class = fo.FormularioBiblioteca
+    template_name = 'biblio_hub/biblioteca/formulario_biblioteca.html'
+    success_url = reverse_lazy('listado_bibliotecas')
+
+    def get_context_data(self, **kwargs):
+        context = super().get_context_data(**kwargs)
+        if self.request.POST:
+            context['direccion_form'] = fo.FormularioDireccion(
+                self.request.POST,
+                instance=self.object.direccion,
+                prefix='dir'
+            )
+        else:
+            context['direccion_form'] = fo.FormularioDireccion(
+                instance=self.object.direccion,
+                prefix='dir'
+            )
+        return context
+
+    def form_valid(self, form):
+        context = self.get_context_data()
+        direccion_form = context['direccion_form']
+
+        if direccion_form.is_valid():
+            with transaction.atomic():
+                direccion_form.save()
+                return super().form_valid(form)
+        else:
+            return self.render_to_response(self.get_context_data(form=form))
+
+
+class DetalleBiblioteca(DetailView):
+    model = mo.Biblioteca
+    template_name = 'biblio_hub/biblioteca/detalle_biblioteca.html'
+
+
+# class EliminarBiblioteca(LoginRequiredMixin, DeleteView):
+class EliminarBiblioteca(DeleteView):
+    model = mo.Biblioteca
+    template_name = 'biblio_hub/biblioteca/eliminar_biblioteca.html'
+    success_url = reverse_lazy('listado_bibliotecas')
+
+
+class ListadoAutores(ListView):
+    model = mo.Autor
+    template_name = 'biblio_hub/autor/lista_autores.html'
+
+
+class CrearAutor(CreateView):
+    model = mo.Autor
+    form_class = fo.FormularioAutor
+    template_name = 'biblio_hub/autor/formulario_autor.html'
+    success_url = 'listado_autores'
+
+
+# class ActualizarAutor(LoginRequiredMixin, UpdateView):
+class ActualizarAutor(UpdateView):
+    model = mo.Autor
+    form_class = fo.FormularioAutor
+    template_name = 'biblio_hub/autor/formulario_autor.html'
+    success_url = reverse_lazy('listado_autores')
+
+
+class DetalleAutor(DetailView):
+    model = mo.Autor
+    template_name = 'biblio_hub/autor/detalle_autor.html'
+
+
+# class EliminarAutor(LoginRequiredMixin, DeleteView):
+class EliminarAutor(DeleteView):
+    model = mo.Autor
+    template_name = 'biblio_hub/autor/eliminar_autor.html'
+    success_url = reverse_lazy('listado_autores')
+
 
 class ListadoCategorias(ListView):
     model = mo.SubGenero
     template_name = 'biblio_hub/categoria/lista_categorias.html'
 
+
 class CrearCategoria(CreateView):
     model = mo.SubGenero
     form_class = fo.SubGeneroForm
-    success_url = 'listado_categorias'
     template_name = 'biblio_hub/categoria/formulario_categoria.html'
+    success_url = 'listado_categorias'
+
 
 class ActualizarCategoria(UpdateView):
     model = mo.SubGenero
     form_class = fo.SubGeneroForm
-    success_url = reverse_lazy('listado_categorias')
     template_name = 'biblio_hub/categoria/formulario_categoria.html'
+    success_url = reverse_lazy('listado_categorias')
 
-class AutorListView(ListView):
-    model = mo.Autor
-    template_name = 'biblio_hub/autor/lista_autores.html'
-    
-class AutorCreateView(CreateView):
-    form_class = fo.AutorForm
-    model = mo.Autor
-    success_url = 'listado_autores'
-    template_name = 'biblio_hub/autor/crear_autor.html'
 
 class ListadoLibros(ListView):
     model = mo.Libro
     template_name = 'biblio_hub/libro/lista_libros.html'
-    
-class CrearLibro(LoginRequiredMixin,CreateView):
-    form_class = fo.LibroForm
-    model = mo.Libro
-    success_url = 'listado_libros'
-    template_name = 'biblio_hub/libro/formulario_libro.html'
 
-class ActualizarLibro(LoginRequiredMixin,UpdateView):
+
+# class CrearLibro(LoginRequiredMixin, CreateView):
+class CrearLibro(CreateView):
     form_class = fo.LibroForm
     model = mo.Libro
-    success_url = reverse_lazy('listado_libros')
     template_name = 'biblio_hub/libro/formulario_libro.html'
+    success_url = 'listado_libros'
+
+
+# class ActualizarLibro(LoginRequiredMixin, UpdateView):
+class ActualizarLibro(UpdateView):
+    form_class = fo.LibroForm
+    model = mo.Libro
+    template_name = 'biblio_hub/libro/formulario_libro.html'
+    success_url = reverse_lazy('listado_libros')
+
 
 class DetalleLibro(DetailView):
     model = mo.Libro
     template_name = 'biblio_hub/libro/detalle_libro.html'
-    
-class EliminarLibro(LoginRequiredMixin,DeleteView):
+
+
+# class EliminarLibro(LoginRequiredMixin, DeleteView):
+class EliminarLibro(DeleteView):
     model = mo.Libro
-    success_url = reverse_lazy('listado_libros')
     template_name = 'biblio_hub/libro/eliminar_libro.html'
+    success_url = reverse_lazy('listado_libros')

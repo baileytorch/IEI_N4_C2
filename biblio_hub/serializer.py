@@ -59,3 +59,57 @@ class SubGeneroSerializer(serializers.ModelSerializer):
     class Meta:
         model = SubGenero
         fields = ('__all__')
+
+
+class EditorialSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Editorial
+        fields = ('__all__')
+
+
+class IdiomaSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Idioma
+        fields = ('__all__')
+
+
+class EdicionSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Edicion
+        fields = ('__all__')
+
+
+class LibroSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Libro
+        fields = ('__all__')
+
+
+class EstadoSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Estado
+        fields = ('__all__')
+
+
+class UbicacionSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Ubicacion
+        fields = ('__all__')
+
+
+class InventarioSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Inventario
+        fields = ('__all__')
+
+
+class UsuarioSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Usuario
+        fields = ('__all__')
+
+
+class PrestamoSerializer(serializers.ModelSerializer):
+    class Meta:
+        model = Prestamo
+        fields = ('__all__')

@@ -1,16 +1,15 @@
 # IEI_N4_C2
 
-## Clases de Backend con Django
+# Clases de Backend con Django
 
 Como buenos desarrolladores, ya debemos tener creado un repositorio para trabajar el código de la aplicación que debemos construir.
 
 - Si no ha trabajado aún con repositorios, he construido una pequeña guía paso a paso que está disponible en sus ambientes de aprendizaje.
 - Cada estudiante debe construir un proyecto que se ha asignado con anterioridad. La lista de estudiantes con los proyectos asignados y la descripción de los proyectos, los puede encontrar en su ambiente de aprendizaje.
 
-## Creación de Proyectos con Django
+# Creación de Proyectos con Django
 
-1.  **Creación de Ambiente Virtual**
-
+1.  ## Creación de Ambiente Virtual
     - Habiendo creado y clonado nuestro repositorio, abrimos la carpeta contenedora en VS Code.
     - Dentro de este directorio, crearemos un ambiente virtual que mantendrá aislada toda la configuración de nuestro proyecto y su entorno de trabajo.
     - Para lograrlo, iniciaremos un nuevo terminal, estando ubicados en el directorio principal.
@@ -26,8 +25,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
       - _Libs_: Directorio donde encontraremos las librerías asociadas a nuestro proyecto. Cuando está recién creado, sólo contendrá _PIP_.
       - _Scripts_: Directorio que contiene distintos scripts que serán usados durante el desarrollo, como Activate y deactivate.
 
-2.  **Activación de Ambiente Virtual**
-
+2.  ## Activación de Ambiente Virtual
     - Mediante el terminal accedemos al directorio creado anteriormente y a su subdirectorio Scripts, ejecutando el siguiente comando:
 
       ```
@@ -61,8 +59,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
 
     - El comando _cd.._ permite salir de un directorio y ubicarnos en el superior, por lo que deberíamos ejecutarlo 2 veces para llegar al directorio principal, saliendo de _mi_ambiente\Scripts_.
 
-3.  **Actualización de PIP**
-
+3.  ## Actualización de PIP
     - A pesar de haber generado una instalación del entorno desde cero, no está asegurado que contenga la última versión de PIP, por lo que debemos actualizarlo.
     - Para lograrlo, ejecutamos el siguiente comando en nuestro terminal:
 
@@ -70,8 +67,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
       python -m pip install --upgrade pip
       ```
 
-4.  **Instalación de Entorno Django**
-
+4.  ## Instalación de Entorno Django
     - Mediante terminal, estando ubicados en el directorio raíz de la aplicación, ejecutaremos el siguiente comando:
 
       ```
@@ -89,15 +85,14 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
       django-admin startproject motor_django .
       ```
 
-    - *motor_django* es el nombre que le daremos a la estructura de directorios y archivos que contendrá el motor del framework. 
+    - _motor_django_ es el nombre que le daremos a la estructura de directorios y archivos que contendrá el motor del framework.
     - No debe olvidar el _PUNTO_ al final del comando, para indicar que el directorio de Django se debe crear en el directorio principal de trabajo.
     - Este comando creó la estructura de archivos de Django con nombre _motor_django_, el que Ud. puede cambiar al que guste. Debemos recordar que debe ser suficientemente descriptivo, por lo que es común usar el acrónimo _drf_ por _Django Rest Framework_.
     - Este directorio contiene los archivos de configuración de Django, dentro de los que tenemos.
       - _settings.py_, contiene configuraciones generales, como la conexión a la base de datos.
       - _urls.py_, contiene las rutas para redirigir las solicitudes _REQUEST_ que lleguen a la aplicación.
 
-5.  **Creación de la Aplicación**
-
+5.  ## Creación de la Aplicación
     - A continuación, para crear la aplicación que debemos construir, ejecutaremos el siguiente comando mediante terminal:
 
       ```
@@ -119,7 +114,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
 
     - Este comando inicia el servidor, el que se carga en la url http://127.0.0.1:8000.
 
-6.  **Plantillas Base**
+6.  ## Plantillas Base
 
     Las plantillas base permiten crear un esqueleto de diseño común para todas las páginas de una aplicación, evitando la repetición de código HTML y manteniendo la consistencia visual. Esto se logra creando un archivo HTML base que contiene bloques de contenido dinámico, y luego extendiendo esta plantilla en otras páginas para rellenar esos bloques con contenido específico de cada vista.
     - Dentro del directorio de nuestra aplicación, crearemos un nuevo directorio llamado _templates_, donde pondremos todas las vistas de nuestra aplicación.
@@ -148,21 +143,16 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
     - Las vistas extienden desde la plantilla base utilizando la sintaxis `{% extends "plantilla_base.html" %}`.
 
       ```html
-      {% extends "base.html" %}
-      
-      {% block titulo %}Página de Inicio{% endblock %}
-      
-      {% block titulo_encabezado %}¡Bienvenido a mi sitio!{%endblock %}
-      
-      {% block contenido %}
+      {% extends "base.html" %} {% block titulo %}Página de Inicio{% endblock %}
+      {% block titulo_encabezado %}¡Bienvenido a mi sitio!{%endblock %} {% block
+      contenido %}
       <p>Este es el contenido específico de la página de inicio.</p>
       {% endblock %}
       ```
 
-7.  **Modificando la página de inicio**
-
+7.  ## Modificando la página de inicio
     - Por defecto cuando iniciamos el servidor, carga una página con información de Django, pero no es lo que debiéramos ver cuando cargamos una aplicación, por lo que cambiaremos la página de inicio.
-    - Primero debemos indicarle a Django que el directorio de nuestra aplicación contiene una APP, agregamos nuestra APP a la lista *INSTALLED_APPS* de *motor_django/settings.py*:
+    - Primero debemos indicarle a Django que el directorio de nuestra aplicación contiene una APP, agregamos nuestra APP a la lista _INSTALLED_APPS_ de _motor_django/settings.py_:
 
       ```
       INSTALLED_APPS = [
@@ -171,40 +161,39 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
       ]
       ```
 
-    - Dentro del subdiretorio _mi_aplicacion/templates_ creamos la vista HTML que será renderizada por el método que crearemos para cargar la página cuando inicie la aplicación, la que llamaremos *bienvenida.html*.
+    - Dentro del subdiretorio _mi_aplicacion/templates_ creamos la vista HTML que será renderizada por el método que crearemos para cargar la página cuando inicie la aplicación, la que llamaremos _bienvenida.html_.
     - Dentro de este archivo, pondremos el código HTML de nuestra página de bienvenida.
-    - En el archivo *mi_aplicacion/views.py* generamos el método que renderizará la vista creada:
+    - En el archivo _mi_aplicacion/views.py_ generamos el método que renderizará la vista creada:
 
       ```
       from django.shortcuts import render
 
       def bienvenida(request):
-          return render(request, 'bienvenida.html')
+        return render(request, 'bienvenida.html')
       ```
 
-    - Luego debemos importar las vistas desde nuestra app en *motor_django/urls.py* y llamar al método que renderizará esa vista:
+    - Luego debemos importar las vistas desde nuestra app en _motor_django/urls.py_ y llamar al método que renderizará esa vista:
 
       ```
       from mi_aplicacion import views
 
       urlpatterns = [
-          path('admin/', admin.site.urls),
-          path('', views.bienvenida, name='bienvenida'),
+        path('admin/', admin.site.urls),
+        path('', views.bienvenida, name='bienvenida'),
       ]
       ```
 
     - Esta ruta o _PATH_ recibe 4 argumentos:
       - Ruta(string): Obligatorio. Patrón URL usado para identificar la ruta indicada en la aplicación. En este caso es '', una ruta vacía, o el inicio de nuestra APP, después del nombre del servidor *http://127.0.0.1:8000/*.
-      - Vista(function): Obligatorio. Función que se llamará al cargar esa URL en la aplicación, la que debería existir en *mi_aplicacion/views.py*. En este caso llamaremos a la función *bienvenida*.
+      - Vista(function): Obligatorio. Función que se llamará al cargar esa URL en la aplicación, la que debería existir en _mi_aplicacion/views.py_. En este caso llamaremos a la función _bienvenida_.
       - Argumentos(Dictionary): Opcional. Argumentos que se enviarán a nuestra función.
-      - name(string): Opcional. Nombre que le daremos a nuestro patrón URL. En este caso lo llamaremos *'bienvenida'* y de esa forma podemos llamarlo por nombre en la barra de navegación.
+      - name(string): Opcional. Nombre que le daremos a nuestro patrón URL. En este caso lo llamaremos _'bienvenida'_ y de esa forma podemos llamarlo por nombre en la barra de navegación.
 
     - Cuando iniciemos nuevamente nuestro servidor, debiera cargar la vista recién creada en lugar de la vista Django por defecto.
 
-8.  **Página de Error 404 Genérica**
-
+8.  ## Página de Error 404 Genérica
     - Si python NO encuentra un recurso (página) solicitado, arrojará una página de error con información del servidor, lo que involucra un serio problema de seguridad. Para evitarlo, debemos cargar un página genérica de error, lo que lograremos de la siguiente forma:
-      - Deshabilitamos el modo de pruebas de nuestra aplicación en *motor_django/settings.py*:
+      - Deshabilitamos el modo de pruebas de nuestra aplicación en _motor_django/settings.py_:
 
         ```
         DEBUG = False
@@ -217,18 +206,18 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
         The requested resource was not found on this server.
         ```
 
-      - Si la aplicación NO esta corriendo en modo de prueba, implica que está en modo productivo, lo que nos debería indicar que nuestro servidor local no debería funcionar. Para resolver esto, debemos AUTORIZAR nuestro servidor local, para permitirle que funcione en modo de producción, modificando *motor_django/settings.py*:
+      - Si la aplicación NO esta corriendo en modo de prueba, implica que está en modo productivo, lo que nos debería indicar que nuestro servidor local no debería funcionar. Para resolver esto, debemos AUTORIZAR nuestro servidor local, para permitirle que funcione en modo de producción, modificando _motor_django/settings.py_:
 
         ```
         ALLOWED_HOSTS = ['localhost','127.0.0.1']
         ```
 
-      - Para que se muestre una página de error creada por nosotros, dentro del directorio *templates*, creado anteriormente, crearemos un archivo *html* de nombre *404*. Django buscará en este directorio ese archivo y lo cargará al no encontrar un recurso.
+      - Para que se muestre una página de error creada por nosotros, dentro del directorio _templates_, creado anteriormente, crearemos un archivo _html_ de nombre _404_. Django buscará en este directorio ese archivo y lo cargará al no encontrar un recurso.
 
-9.  **Manejo de Archivos Estáticos**
+9.  ## Manejo de Archivos Estáticos
 
     Para cargar y usar tus propios archivos estáticos (CSS, JavaScript, imágenes) en Django, sigue estos pasos básicos.
-    - Asegúrate de que en tu archivo *motor_django/settings.py* esté configurado el STATIC_URL y la ruta donde Django buscará los archivos:
+    - Asegúrate de que en tu archivo _motor_django/settings.py_ esté configurado el STATIC_URL y la ruta donde Django buscará los archivos:
 
       ```
       STATIC_URL = 'static/'
@@ -259,29 +248,36 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
 
         <!DOCTYPE html>
         <html lang="es">
-
-        <head>
-            <meta charset="UTF-8">
-            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <head>
+            <meta charset="UTF-8" />
+            <meta
+              name="viewport"
+              content="width=device-width, initial-scale=1.0"
+            />
 
             {% block titulo %}
             <title>Plantilla</title>
             {% endblock %}
 
-            <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}">
-            <link rel="stylesheet" href="{% static 'css/datatables.css' %}">
+            <link rel="stylesheet" href="{% static 'css/bootstrap.css' %}" />
+            <link rel="stylesheet" href="{% static 'css/datatables.css' %}" />
 
-            <link rel="shortcut icon" href="{% static 'images/logo.png' %}" type="image/x-icon">
+            <link
+              rel="shortcut icon"
+              href="{% static 'images/logo.png' %}"
+              type="image/x-icon"
+            />
             {% block estilos %}{% endblock %}
 
             <script src="{% static 'js/bootstrap.bundle.js' %}"></script>
             <script src="{% static 'js/jquery_v4.0.0.js' %}"></script>
             <script src="{% static 'js/datatables.js' %}"></script>
             {% block script %}{% endblock %}
-        </head>
+          </head>
+        </html>
         ```
 
-10. **Manejo de Base de Datos**
+10. ## Manejo de Base de Datos
 
     Una base de datos en entornos profesionales debe controlarse con usuarios específicos con permisos otorgados explícitamente. Esto lo lograremos ejecutando sentencias SQL directamente en el motor de DB, de la siguiente forma:
     - Crear usuario remoto 'Usuario' con contraseña 'mi_contraseña'
@@ -330,8 +326,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
       }
       ```
 
-11. **Modelo de Datos**
-
+11. ## Modelo de Datos
     - Django controlará la base de datos mediante migraciones, scripts de bases de datos que modificarán la estructura de datos.
     - Django maneja varias tablas de manera predeterminada para información interna, para que se creen en la DB, debemos ejecutar el comando:
 
@@ -413,7 +408,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
 
     > Cada vez que modifiquemos el modelo de datos, crearemos una nueva migración y la aplicaremos a la base de datos para que se actualice de acuerdo a nuestro modelo.
 
-12. **Datos Iniciales de la Aplicación**
+12. ## Datos Iniciales de la Aplicación
 
     Al estar definida nuestra base de datos y aplicadas las migraciones de nuestro modelo de datos, tenemos la estructura de datos requerida para alojar nuestros registros.
     En este punto será importante contar con datos genéricos iniciales de la aplicación, como listas o parámetros que deben estar pre-cargados.
@@ -446,12 +441,13 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
     Donde _"pk"_ es el campo _id_ generado de manera automática por Django y _fields_ serán los atributos de nuestro modelo.
 
     Para cargar los datos en la tabla correspondiente, ejecutaremos el comando:
-      ```
-      python manage.py loaddata mi_data.json
-      ```
 
-13. **Desacoplar Datos Sensibles**
-    
+    ```
+    python manage.py loaddata mi_data.json
+    ```
+
+13. ## Desacoplar Datos Sensibles
+
     Ahora que ya estamos trabajando con una DB externa, debemos usar credenciales para conectarnos a esta nueva DB. Cualquier credencial o dato sensible no debería existir en código, incluyendo la _'SECRET_KEY'_ de Django, por lo que debemos _DESACOPLAR_ esos datos y ponerlos en un archivo de ambiente.
     - Instalamos la librería _decouple_ para desacoplar los datos y posteriormente leerlos desde un archivo de ambiente. El siguiente comando será necesario para instalar la librería:
 
@@ -478,7 +474,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
     El método _config_ traerá el valor de la variable almacenada en el archivo de ambiente que tenga el nombre que le pasamos al método como argumento.
     El mismo procedimiento debemos usar para procesar la información de la base de datos.
 
-14. **Instalación Django Rest Framework**
+14. ## Instalación Django Rest Framework
 
     Django Rest Framework es una librería que contiene muchas herramientas que usaremos en nuestro desarrollo django, como los serializadores.
     Para instalarlo ejecutaremos el siguiente comando mediante terminal:
@@ -493,9 +489,9 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
             ...
         ]
 
-15. **Incorporar Modelo de Datos al administrador de Django**
+15. ## Incorporar Modelo de Datos al administrador de Django
 
-    En el archivo *mi_aplicacion/admin.py* debemos _REGISTRAR_ nuestro modelo de datos, para que el admin de django pueda procesar los datos.
+    En el archivo _mi_aplicacion/admin.py_ debemos _REGISTRAR_ nuestro modelo de datos, para que el admin de django pueda procesar los datos.
     Esto lo lograremos de la siguiente forma:
     _admin.py_
 
@@ -509,7 +505,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
 
     Cuando ingresemos a la aplicación, en la sección _admin_ podremos hacer _CRUD_ de cada objeto de nuestro modelo de datos que haya sido registrado.
 
-16. **Creación de Serializadores**
+16. ## Creación de Serializadores\*\*
 
     La librería _rest_framework_ que instalamos anteriormente, tiene la herramienta para serializar nuestro modelo de datos en formato _JSON_, que será necesario para trabajar los datos en la aplicación web, lo que lograremos siguiendo estos pasos:
     - Primero crearemos un archivo _serializer.py_ en el directorio de nuestra aplicación.
@@ -535,7 +531,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
                 fields = ('atributo_referenciado','atributo_2')
                 # De esta forma nosotros decidimos qué atributos de nuestra clase/modelo se serializarán
 
-17. **Creación de Vistas CBV**
+17. ## Creación de Vistas CBV
 
     CBV es el acrónimo de Class Based View o _Vista Basada en Clase_, es una colección de vistas basadas en un modelo de datos y que nos permiten hacer _CRUD_ de los datos de ese modelo.
     Las vistas basadas en clase se crearán dentro de _mi_aplicacion/views.py_, nuestro archivo controlador, siguiendo las siguientes instrucciones:
@@ -549,17 +545,17 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
     from rest_framework import viewsets
     from . import models
     from . import serializer
-    
+
     class MiClaseViewSet(viewsets.ModelViewSet):
         queryset = models.MiClase.objects.all()
         serializer_class = serializer.MiClaseSerializer
-        
+
     class MiClase2ViewSet(viewsets.ModelViewSet):
         queryset = models.MiClase2.objects.all()
         serializer_class = serializer.MiClase2Serializer
     ```
 
-18. **Creación de Rutas**
+18. ## Creación de Rutas
 
     Los ViewSet que creamos en el paso anterior generan las vistas y métodos para hacer el _CRUD_ de nuestros datos con métodos _HTTP/S_ de tipo _POST_, _GET_, _PUT/PATCH_ o _DELETE_, pero ahora necesitamos llegar hasta esos métodos o _END-POINTS_, por lo que debemos generar las rutas necesarias.
     - En el directorio de nuestra aplicación creamos un nuevo archivo _urls.py_, donde gestionaremos todas las rutas necesarias para nuestro modelo de datos completo.
@@ -581,12 +577,11 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
       ]
       ```
 
-    - La *r* delante del string para generar la ruta es para evitar saltos de línea generados cuando se crea la ruta, es un tipo de dato *RAW* de Python.
-    - El _urlpatterns_ incluirá todas las rutas generadas dentro del enrutador y será necesario para enviarlas a *motor_django/urls.py*.
+    - La _r_ delante del string para generar la ruta es para evitar saltos de línea generados cuando se crea la ruta, es un tipo de dato _RAW_ de Python.
+    - El _urlpatterns_ incluirá todas las rutas generadas dentro del enrutador y será necesario para enviarlas a _motor_django/urls.py_.
 
-19. **Incorporación de rutas a Django**
-
-    - Para que las rutas generadas en la aplicación queden disponibles dentro de *motor_django/urls.py*, debemos importarlas e incluirlas, de la siguiente forma:
+19. ## Incorporación de rutas a Django
+    - Para que las rutas generadas en la aplicación queden disponibles dentro de _motor_django/urls.py_, debemos importarlas e incluirlas, de la siguiente forma:
 
       ```
       from django.contrib import admin
@@ -602,13 +597,13 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
 
     - Con todo lo anterior, ya podemos iniciar nuestra aplicación, dirigirnos a: *http://127.0.0.1:8000/mi_aplicacion/* y comenzar a hacer _CRUD_ de nuestros modelos.
 
-20. **CRUD Manual**
+20. ## CRUD Manual
 
-    En los pasos anteriores usamos *ViewSet* de Django REST Framework para exponer un CRUD mediante una API. En este apartado construiremos las vistas tradicionales de Django para listar, crear, editar y consultar registros desde plantillas HTML. También agregaremos la opción de habilitar o deshabilitar un registro sin eliminarlo de la base de datos, lo que conocemos como eliminado lógico.
+    En los pasos anteriores usamos _ViewSet_ de Django REST Framework para exponer un CRUD mediante una API. En este apartado construiremos las vistas tradicionales de Django para listar, crear, editar y consultar registros desde plantillas HTML. También agregaremos la opción de habilitar o deshabilitar un registro sin eliminarlo de la base de datos, lo que conocemos como eliminado lógico.
 
     ### Crear los formularios
 
-    Crea el archivo *mi_aplicacion/forms.py*. Usaremos un *ModelForm* para que Django genere el formulario de creación y edición a partir de los campos del modelo. En el siguiente ejercicios deberás reemplazar los campos del ejemplo por los que existan en tu modelo. Una consideración especial tendremos con el campo *habilitado*, el que se gestiona por separado para evitar que se cambie desde el formulario de edición:
+    Crea el archivo _mi_aplicacion/forms.py_. Usaremos un _ModelForm_ para que Django genere el formulario de creación y edición a partir de los campos del modelo. En el siguiente ejercicios deberás reemplazar los campos del ejemplo por los que existan en tu modelo. Una consideración especial tendremos con el campo _habilitado_, el que se gestiona por separado para evitar que se cambie desde el formulario de edición:
 
     ```
     from django import forms
@@ -635,88 +630,87 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
             fields = ['habilitado']
     ```
 
-    Los *widgets* permiten definir cómo se representa cada campo en HTML y agregar clases CSS, por ejemplo, las clases de Bootstrap.
-    El campo *habilitado* será usado por un método que crearemos más adelante, *CambiarEstadoForm*, para deshabilitar o habilitar el objeto en cuestión.
+    Los _widgets_ permiten definir cómo se representa cada campo en HTML y agregar clases CSS, por ejemplo, las clases de Bootstrap.
+    El campo _habilitado_ será usado por un método que crearemos más adelante, _CambiarEstadoForm_, para deshabilitar o habilitar el objeto en cuestión.
 
     ### Crear las vistas
 
     En _mi_aplicacion/views.py_ importa las vistas genéricas, los formularios y el modelo. Luego, crea las vistas en el siguiente orden:
+    1.  #### ListView
 
-    1. **ListView**
+        _ListView_ obtiene los registros del modelo y los entrega a una plantilla. Por defecto, la lista está disponible en _object_list_:
 
-       _ListView_ obtiene los registros del modelo y los entrega a una plantilla. Por defecto, la lista está disponible en _object_list_:
+            from django.views.generic import ListView
+            from .models import MiModelo
 
-           from django.views.generic import ListView
-           from .models import MiModelo
+            class RegistroListView(ListView):
+                model = MiModelo
+                template_name = 'mi_aplicacion/registros/lista_registros.html'
 
-           class RegistroListView(ListView):
-               model = MiModelo
-               template_name = 'mi_aplicacion/registros/lista_registros.html'
+    2.  #### CreateView
 
-    2. **CreateView**
+        _CreateView_ muestra y procesa el formulario de creación. Al guardarlo correctamente, redirige al listado:
 
-       _CreateView_ muestra y procesa el formulario de creación. Al guardarlo correctamente, redirige al listado:
+            from django.urls import reverse_lazy
+            from django.views.generic import CreateView
+            from .forms import MiModeloForm
 
-           from django.urls import reverse_lazy
-           from django.views.generic import CreateView
-           from .forms import MiModeloForm
+            class RegistroCreateView(CreateView):
+                model = MiModelo
+                form_class = MiModeloForm
+                template_name = 'mi_aplicacion/registros/crear_registro.html'
+                success_url = reverse_lazy('listado_registros')
 
-           class RegistroCreateView(CreateView):
-               model = MiModelo
-               form_class = MiModeloForm
-               template_name = 'mi_aplicacion/registros/crear_registro.html'
-               success_url = reverse_lazy('listado_registros')
+    3.  #### UpdateView
 
-    3. **UpdateView**
+        _UpdateView_ localiza el registro mediante el parámetro _pk_ de la ruta, carga sus valores actuales en el formulario y guarda los cambios:
 
-       _UpdateView_ localiza el registro mediante el parámetro _pk_ de la ruta, carga sus valores actuales en el formulario y guarda los cambios:
+            from django.views.generic import UpdateView
 
-           from django.views.generic import UpdateView
+            class RegistroUpdateView(UpdateView):
+                model = MiModelo
+                form_class = MiModeloForm
+                template_name = 'mi_aplicacion/registros/editar_registro.html'
+                success_url = reverse_lazy('listado_registros')
 
-           class RegistroUpdateView(UpdateView):
-               model = MiModelo
-               form_class = MiModeloForm
-               template_name = 'mi_aplicacion/registros/editar_registro.html'
-               success_url = reverse_lazy('listado_registros')
+    4.  #### Método para deshabilitar o habilitar
 
-    4. **Método para deshabilitar o habilitar**
+        Antes de crear esta vista, agrega a la clase de tu modelo en _mi_aplicacion/models.py_ un campo booleano. Así el registro se podrá deshabilitar sin eliminarlo de la base de datos:
 
-       Antes de crear esta vista, agrega a la clase de tu modelo en _mi_aplicacion/models.py_ un campo booleano. Así el registro se podrá deshabilitar sin eliminarlo de la base de datos:
+            habilitado = models.BooleanField(default=True)
 
-           habilitado = models.BooleanField(default=True)
+        Si el modelo ya tiene migraciones aplicadas, crea y aplica una migración desde el terminal con el ambiente virtual activado:
 
-       Si el modelo ya tiene migraciones aplicadas, crea y aplica una migración desde el terminal con el ambiente virtual activado:
+            .\mi_ambiente\Scripts\Activate
+            python manage.py makemigrations
+            python manage.py migrate
 
-           .\mi_ambiente\Scripts\Activate
-           python manage.py makemigrations
-           python manage.py migrate
+        Asegúrate de que _CambiarEstadoForm_ en _mi_aplicacion/forms.py_ incluya el campo _habilitado_. Luego crea la vista con _UpdateView_; el método _form_valid_ guarda el cambio y redirige al listado:
 
-       Asegúrate de que _CambiarEstadoForm_ en _mi_aplicacion/forms.py_ incluya el campo _habilitado_. Luego crea la vista con _UpdateView_; el método _form_valid_ guarda el cambio y redirige al listado:
+            from django.shortcuts import redirect
+            from django.views.generic import UpdateView
+            from .forms import CambiarEstadoForm
 
-           from django.shortcuts import redirect
-           from django.views.generic import UpdateView
-           from .forms import CambiarEstadoForm
+            class CambiarEstadoView(UpdateView):
+                model = MiModelo
+                form_class = CambiarEstadoForm
 
-           class CambiarEstadoView(UpdateView):
-               model = MiModelo
-               form_class = CambiarEstadoForm
+                def form_valid(self, form):
+                    self.object = form.save()
+                    return redirect('listado_registros')
 
-               def form_valid(self, form):
-                   self.object = form.save()
-                   return redirect('listado_registros')
+        La vista también permite habilitar nuevamente un registro enviando _habilitado=True_.
 
-       La vista también permite habilitar nuevamente un registro enviando _habilitado=True_.
+    5.  ### DetailView (opcional)
 
-    5. **DetailView (opcional)**
+        Para consultar los datos de un registro individual, agrega _DetailView_. También busca el objeto mediante el parámetro _pk_:
 
-       Para consultar los datos de un registro individual, agrega _DetailView_. También busca el objeto mediante el parámetro _pk_:
+            from django.views.generic import DetailView
 
-           from django.views.generic import DetailView
-
-           class RegistroDetailView(DetailView):
-               model = MiModelo
-               template_name = 'mi_aplicacion/registros/detalle_registro.html'
-               context_object_name = 'registro'
+            class RegistroDetailView(DetailView):
+                model = MiModelo
+                template_name = 'mi_aplicacion/registros/detalle_registro.html'
+                context_object_name = 'registro'
 
     _success_url_ indica a dónde se redirige al usuario después de guardar. _reverse_lazy_ permite resolver la ruta por su nombre.
 
@@ -821,7 +815,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
 
     Puedes reemplazar el HTML sencillo de estos ejemplos por tus componentes y estilos, manteniendo las rutas, los nombres de los formularios y los campos correspondientes a tu modelo.
 
-21. **Inicio de Sesión con Django**
+21. ## Inicio de Sesión con Django
 
     El sistema de autenticación incluido con Django se centra en el modelo User, lo que permite manejar cuentas de usuario, permisos, y tareas esenciales como login, logout, y control de contraseñas.
 
@@ -911,7 +905,7 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
       {% endblock %}
       ```
 
-    - Añade la siguiente configuración en tu archivo *settings.py* para redirigir a los usuarios a la página de inicio después de iniciar sesión:
+    - Añade la siguiente configuración en tu archivo _settings.py_ para redirigir a los usuarios a la página de inicio después de iniciar sesión:
 
       ```
       LOGIN_REDIRECT_URL = '/'
@@ -1045,56 +1039,271 @@ Como buenos desarrolladores, ya debemos tener creado un repositorio para trabaja
           return redirect('login')
       ```
 
+22. ## Control de Grupos y Permisos en Django
+
+    Ahora debemos crear grupos, asignarles permisos y usuarios, y restringir vistas basándonos en esos permisos.
+    Un grupo reúne permisos y usuarios. Si un usuario pertenece a un grupo, hereda los permisos de ese grupo.
+    Django también reconoce permisos asignados directamente a un usuario y los permisos especiales de los superusuarios.
+    1.  ### Permisos que proporciona Django
+
+        Django crea 4 permisos para cada modelo, con estas acciones:
+        - add agregar registros
+        - view consultar registros
+        - change modificar registros
+        - delete eliminar registros
+
+        El formato del permiso es "nombre_aplicacion.acción_modelo". Por ejemplo:
+        - mi_aplicacion.add_mi_modelo
+        - mi_aplicacion.change_mi_modelo
+        - mi_aplicacion.view_mi_modelo
+        - mi_aplicacion.delete_mi_modelo
+
+        El modelo Group pertenece a la aplicación integrada "auth". Por eso sus permisos son:
+        - auth.view_group
+        - auth.add_group
+        - auth.change_group
+        - auth.delete_group
+
+    2.  ### Creación de Permisos por Django
+
+        Para que Django cree los permisos de los modelos, ejecuta las migraciones, como se indicó en [Modelo de Datos](#modelo-de-datos).
+        Los grupos y sus permisos también se pueden administrar desde el sitio de administración de Django, en /admin/.
+
+    3.  ### Crear el formulario en forms.py
+
+        Para editar un grupo usaremos un ModelForm de django.contrib.auth.models.Group.
+        Group ya tiene los campos "name" y "permissions".
+        La selección de usuarios se agrega como un campo propio del formulario, porque los usuarios se relacionan con el grupo mediante la relación inversa user_set.
+        Agregamos a _forms.py_:
+
+        ```
+        from django import forms
+        from django.contrib.auth.models import Group, Permission
+        from . import models as mo
+
+        class FormularioGrupo(forms.ModelForm):
+          permissions = forms.ModelMultipleChoiceField(
+              queryset=Permission.objects.all(),
+              required=False,
+              widget=forms.CheckboxSelectMultiple
+          )
+          usuarios = forms.ModelMultipleChoiceField(
+              queryset=mo.Usuario.objects.all(),
+              required=False,
+              widget=forms.CheckboxSelectMultiple
+          )
+
+          class Meta:
+              model = Group
+              fields = ["name", "permissions"]
+
+          def __init__(self, *args, **kwargs):
+              super().__init__(*args, **kwargs)
+              if self.instance.pk:
+                  self.fields["usuarios"].initial = self.instance.user_set.all()
+
+          def save(self, commit=True):
+              grupo = super().save(commit=commit)
+              if commit:
+                  grupo.user_set.set(self.cleaned_data["usuarios"])
+              return grupo
+        ```
+
+        En este ejemplo:
+        - _permissions_: permite seleccionar varios permisos. Puedes personalizar su queryset para excluir permisos que no quieras ofrecer en esta pantalla.
+        - _usuarios_: permite seleccionar varios usuarios y no es un campo del modelo Group; por eso no se incluye en Meta.fields.
+        - _**init**_: precarga los usuarios que ya pertenecen al grupo cuando se edita.
+        - _save_: guarda el grupo y reemplaza la lista de usuarios por la selección del formulario. Al usar este formulario, llama a save() sin commit=False, como hacen normalmente CreateView y UpdateView.
+        - Si tu proyecto utiliza otro modelo de usuario, usa ese modelo en el queryset de "usuarios", no necesariamente el User integrado de Django.
+
+        Puedes agregar widgets y atributos HTML a "name" para aplicar estilos, por ejemplo:
+
+        ```
+        forms.TextInput(attrs={"class": "form-control"})
+        ```
+
+    4.  ### Mostrar y enviar el formulario desde una plantilla HTML
+
+        Crea una plantilla _HTML_, por ejemplo templates/mi_aplicacion/grupo/formulario_grupo.html.
+        CreateView y UpdateView pueden compartir la misma plantilla, la que puede ser de la siguiente forma:
+
+        ```html
+        <h3>Administrar grupo</h3>
+        <form method="post">
+          {% csrf_token %} {{ form.non_field_errors }}
+
+          <div>
+            {{ form.name.label_tag }} {{ form.name }} {{ form.name.errors }}
+          </div>
+
+          <div>
+            {{ form.permissions.label_tag }} {{ form.permissions }} {{
+            form.permissions.errors }}
+          </div>
+
+          <div>
+            {{ form.usuarios.label_tag }} {{ form.usuarios }} {{
+            form.usuarios.errors }}
+          </div>
+
+          <button type="submit">Guardar</button>
+        </form>
+        ```
+
+        El formulario debe usar method="post" y siempre incluir {% csrf_token %}. Los errores ayudan a explicar por qué Django no aceptó los datos. Los CheckboxSelectMultiple se muestran como casillas de selección.
+        En las vistas de grupo, configura model=Group, form_class=FormularioGrupo, template_name con la ruta de la plantilla y success_url con la ruta a la que se redirigirá al guardar. La misma plantilla recibe el formulario tanto al crear como al actualizar.
+
+    5.  ### Proteger las vistas basadas en clases (CBV) en views.py
+
+        Para las vistas HTML basadas en clases, usa los mixins de autenticación y permisos de Django. LoginRequiredMixin debe ir antes de PermissionRequiredMixin y de la vista genérica:
+
+        ```
+        from django.contrib.auth.mixins import (LoginRequiredMixin, PermissionRequiredMixin)
+        from django.views.generic import (ListView,CreateView,UpdateView,DeleteView)
+        from django.contrib.auth.models import Group
+        from .forms import FormularioGrupo
+        from .models import Autor
+
+        class ListadoGrupos(LoginRequiredMixin, PermissionRequiredMixin, ListView):
+          permission_required = "auth.view_group"
+          model = Group
+          template_name = "mi_aplicacion/grupo/lista_grupos.html"
+        ```
+
+        Para reutilizar la configuración común y simplificar los llamados de mixin en las CBV, crea un mixin propio:
+
+        ```
+        class GrupoBaseMixin(LoginRequiredMixin, PermissionRequiredMixin):
+          model = Group
+
+        class ListadoGrupos(GrupoBaseMixin, ListView):
+          permission_required = "auth.view_group"
+          template_name = "mi_aplicacion/grupo/lista_grupos.html"
+
+        class CrearGrupo(GrupoBaseMixin, CreateView):
+          permission_required = "auth.add_group"
+          form_class = FormularioGrupo
+          template_name = "mi_aplicacion/grupo/formulario_grupo.html"
+
+        class ActualizarGrupo(GrupoBaseMixin, UpdateView):
+          permission_required = "auth.change_group"
+          form_class = FormularioGrupo
+          template_name = "mi_aplicacion/grupo/formulario_grupo.html"
+
+        class EliminarGrupo(GrupoBaseMixin, DeleteView):
+          permission_required = "auth.delete_group"
+          template_name = "mi_aplicacion/grupo/eliminar_grupo.html"
+
+        class ListadoMiModelo(LoginRequiredMixin, PermissionRequiredMixin, ListView):
+          permission_required = "biblio_hub.view_mimodelo"
+          model = MiModelo
+        ```
+
+        Cada vista debe declarar el permiso que corresponde a su operación. Para permitir más de un permiso se puede usar una lista en permission_required, en cuyo caso, Django exigirá que el usuario tenga todos los permisos de esa lista.
+        Con la configuración predeterminada, una persona no autenticada será enviada a iniciar sesión y una persona autenticada que no tenga permiso recibirá una respuesta 403. Si configuras raise_exception = True en la CBV, también se responderá 403 a la persona no autenticada.
+        Para controlar la vista de error 403, haremos lo mismo indicado para el error [404](#página-de-error-404-genérica), creando una página de error 403.
+
+    6.  ### Proteger las vistas basadas en funciones (FBV) en views.py
+
+        En una vista basada en funciones, usa los decoradores de autenticación y permisos:
+
+        ```
+        from django.contrib.auth.decorators import (login_required, permission_required)
+        from django.shortcuts import render
+        from .models import Autor
+
+        @login_required
+        @permission_required("mi_aplicacion.view_mimodelo", raise_exception=True)
+        def listado_mi_modelo(request):
+            autores = MiModelo.objects.all()
+            return render(
+                request,
+                "mi_aplicacion/mimodelo/lista_mimodelo.html",
+                {"mimodelo": mimodelo},
+            )
+
+        @login_required
+        @permission_required("mi_aplicacion.add_mimodelo", raise_exception=True)
+        def crear_mimodelo(request):
+            # Procesar el formulario y responder la solicitud.
+        ```
+
+        El decorador @login_required va antes de @permission_required. Así se exige iniciar sesión y, luego, contar con el permiso indicado. Si se usa raise_exception=True, una persona autenticada sin permiso recibe un 403.
+        Protege cada operación por separado: consultar usa view, crear usa add, actualizar usa change y eliminar usa delete. No basta con proteger solamente la página de listado.
+
+    7.  ### Mostrar u ocultar acciones en las plantillas _HTML_
+
+        Para mejorar la interfaz, puedes mostrar enlaces o botones solo cuando el usuario tenga el permiso correspondiente:
+
+        ```html
+        {% if perms.mi_aplicacion.add_mimodelo %}
+        <a href="{% url 'crear_mimodelo' %}">Nuevo</a>
+        {% endif %} 
+        
+        {% if perms.mi_aplicacion.change_mimodelo %}
+        <a href="{% url 'actualizar_mimodelo' mimodelo.pk %}">Editar</a>
+        {% endif %} 
+        
+        {% if perms.mi_aplicacion.delete_mimodelo %}
+        <a href="{% url 'eliminar_mimodelo' mimodelo.pk %}">Eliminar</a>
+        {% endif %}
+        ```
+
+        También se puede comprobar un permiso en Python con request.user.has_perm("mi_aplicacion.add_mimodelo").
+
+        > Importante: ocultar un enlace no protege la URL. Una persona podría escribir la dirección directamente en el navegador. La autorización debe aplicarse en la CBV o FBV (backend); la condición de la plantilla es solo una mejora de interfaz.
+
+        > La autenticación comprueba quién es el usuario; la autorización comprueba qué puede hacer.
+        > SessionAuthentication de Django REST Framework se relaciona con la autenticación de solicitudes de una API, pero por sí sola no protege las vistas HTML ni reemplaza PermissionRequiredMixin o permission_required.
+
 ---
 
-**Crear un Usuario Admin de Django**
+## Crear un Usuario Admin de Django
 
 El usuario _ADMIN_ de Django es el que tendrá control administrativo de la aplicación y también podrá hacer _CRUD_ de nuestro modelo de datos.
 Para crearlo, ejecutaremos el siguiente comando mediante nuestro terminal:
 
-        ```
-        python manage.py createsuperuser
-        ```
+```
+python manage.py createsuperuser
+```
 
-    Una vez que jecutamos el comando, este nos pedirá la información del usuario mediante el mismo terminal.
+Una vez que jecutamos el comando, este nos pedirá la información del usuario mediante el mismo terminal.
 
 ---
 
-**Control de Dependecias**
+## Control de Dependecias
 
 Para poder mantener las librerias actualizadas y estandarizadas para todo el equipo de desarrollo, crearemos un archivo de requerimientos con el siguiente comando:
 
-    ```
-    pip freeze > requirements.txt
-    ```
+```
+pip freeze > requirements.txt
+```
 
 Este archivo tendrá una lista de todas las librerías incluídas en nuestro _VENV_, las que posteriormente podrán ser instaladas en cualquier nuevo _VENV_ ejecutando el siguiente comando:
 
-    ```
-    pip install -r requirements.txt
-    ```
+```
+pip install -r requirements.txt
+```
 
 > Cada vez que agreguemos una nueva librería actualizaremos el archivo de requerimientos con el comando _FREEZE_.
 
 ---
 
-**Control de Fechas Global**
+## Control de Fechas Global
 
 Si se necesita aplicar el mismo formato de fecha en toda la aplicación, debemos agregar un configuración global en _settings.py_ como un diccionario llamado _REST_FRAMEWORK_.
 
-    ```
-    REST_FRAMEWORK = {
-        'DATETIME_FORMAT': '%Y-%m-%d %H:%M:%S',
+```
+REST_FRAMEWORK = {
+  'DATETIME_FORMAT': '%Y-%m-%d %H:%M:%S',
 
-        # Formatos de entrada global aceptados por campos DateTimeFields
-        'DATETIME_INPUT_FORMATS': ['%d-%m-%Y %H:%M:%S', '%d-%m-%Y', 'iso-8601'],
+  # Formatos de entrada global aceptados por campos DateTimeFields
+  'DATETIME_INPUT_FORMATS': ['%d-%m-%Y %H:%M:%S', '%d-%m-%Y', 'iso-8601'],
 
-        # Formato de salida global para campos DateFields
-        'DATE_FORMAT': '%d-%m-%Y',
+  # Formato de salida global para campos DateFields
+  'DATE_FORMAT': '%d-%m-%Y',
 
-        # Formatos de entrada global aceptados por campos DateFields
-        'DATE_INPUT_FORMATS': ['%d-%m-%Y'],
-    }
-    ```
-
----
+  # Formatos de entrada global aceptados por campos DateFields
+  'DATE_INPUT_FORMATS': ['%d-%m-%Y'],
+}
+```

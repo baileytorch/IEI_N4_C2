@@ -2,7 +2,7 @@ from django.db import transaction
 from django.shortcuts import render
 from django.urls import reverse_lazy
 from django.contrib.auth.decorators import login_required
-# from django.contrib.auth.mixins import LoginRequiredMixin
+from django.contrib.auth.mixins import LoginRequiredMixin,PermissionRequiredMixin
 # from rest_framework.authentication import SessionAuthentication
 from django.views.generic import ListView, CreateView, UpdateView, DetailView, DeleteView
 
@@ -180,12 +180,14 @@ class EliminarDireccion(DeleteView):
     success_url = reverse_lazy('listado_direcciones')
 
 
-class ListadoBibliotecas(ListView):
+class ListadoBibliotecas(LoginRequiredMixin, PermissionRequiredMixin, ListView):
+    permission_required = 'biblio_hub.view_biblioteca'
     model = mo.Biblioteca
     template_name = 'biblio_hub/biblioteca/lista_bibliotecas.html'
 
 
-class CrearBiblioteca(CreateView):
+class CrearBiblioteca(LoginRequiredMixin, PermissionRequiredMixin, CreateView):
+    permission_required = 'biblio_hub.add_biblioteca'
     model = mo.Biblioteca
     form_class = fo.FormularioBiblioteca
     template_name = 'biblio_hub/biblioteca/formulario_biblioteca.html'
@@ -213,8 +215,8 @@ class CrearBiblioteca(CreateView):
             return self.render_to_response(self.get_context_data(form=form))
 
 
-# class ActualizarBiblioteca(LoginRequiredMixin, UpdateView):
-class ActualizarBiblioteca(UpdateView):
+class ActualizarBiblioteca(LoginRequiredMixin, PermissionRequiredMixin, UpdateView):
+    permission_required = 'biblio_hub.change_biblioteca'
     model = mo.Biblioteca
     form_class = fo.FormularioBiblioteca
     template_name = 'biblio_hub/biblioteca/formulario_biblioteca.html'
@@ -247,45 +249,49 @@ class ActualizarBiblioteca(UpdateView):
             return self.render_to_response(self.get_context_data(form=form))
 
 
-class DetalleBiblioteca(DetailView):
+class DetalleBiblioteca(LoginRequiredMixin, PermissionRequiredMixin, DetailView):
+    permission_required = 'biblio_hub.view_biblioteca'
     model = mo.Biblioteca
     template_name = 'biblio_hub/biblioteca/detalle_biblioteca.html'
 
 
-# class EliminarBiblioteca(LoginRequiredMixin, DeleteView):
-class EliminarBiblioteca(DeleteView):
+class EliminarBiblioteca(LoginRequiredMixin, PermissionRequiredMixin, DeleteView):
+    permission_required = 'biblio_hub.delete_biblioteca'
     model = mo.Biblioteca
     template_name = 'biblio_hub/biblioteca/eliminar_biblioteca.html'
     success_url = reverse_lazy('listado_bibliotecas')
 
 
-class ListadoAutores(ListView):
+class ListadoAutores(LoginRequiredMixin, PermissionRequiredMixin, ListView):
+    permission_required = 'biblio_hub.view_autor'
     model = mo.Autor
     template_name = 'biblio_hub/autor/lista_autores.html'
 
 
-class CrearAutor(CreateView):
+class CrearAutor(LoginRequiredMixin, PermissionRequiredMixin,CreateView):
+    permission_required = 'biblio_hub.add_autor'
     model = mo.Autor
     form_class = fo.FormularioAutor
     template_name = 'biblio_hub/autor/formulario_autor.html'
     success_url = 'listado_autores'
 
 
-# class ActualizarAutor(LoginRequiredMixin, UpdateView):
-class ActualizarAutor(UpdateView):
+class ActualizarAutor(LoginRequiredMixin, PermissionRequiredMixin, UpdateView):
+    permission_required = 'biblio_hub.change_autor'
     model = mo.Autor
     form_class = fo.FormularioAutor
     template_name = 'biblio_hub/autor/formulario_autor.html'
     success_url = reverse_lazy('listado_autores')
 
 
-class DetalleAutor(DetailView):
+class DetalleAutor(LoginRequiredMixin, PermissionRequiredMixin,DetailView):
+    permission_required = 'biblio_hub.view_autor'
     model = mo.Autor
     template_name = 'biblio_hub/autor/detalle_autor.html'
 
 
-# class EliminarAutor(LoginRequiredMixin, DeleteView):
-class EliminarAutor(DeleteView):
+class EliminarAutor(LoginRequiredMixin, PermissionRequiredMixin, DeleteView):
+    permission_required = 'biblio_hub.delete_autor'
     model = mo.Autor
     template_name = 'biblio_hub/autor/eliminar_autor.html'
     success_url = reverse_lazy('listado_autores')
@@ -310,34 +316,36 @@ class ActualizarCategoria(UpdateView):
     success_url = reverse_lazy('listado_categorias')
 
 
-class ListadoLibros(ListView):
+class ListadoLibros(LoginRequiredMixin, PermissionRequiredMixin, ListView):
+    permission_required = 'biblio_hub.view_libro'
     model = mo.Libro
     template_name = 'biblio_hub/libro/lista_libros.html'
 
 
-# class CrearLibro(LoginRequiredMixin, CreateView):
-class CrearLibro(CreateView):
+class CrearLibro(LoginRequiredMixin, PermissionRequiredMixin, CreateView):
+    permission_required = 'biblio_hub.add_libro'
     form_class = fo.LibroForm
     model = mo.Libro
     template_name = 'biblio_hub/libro/formulario_libro.html'
     success_url = 'listado_libros'
 
 
-# class ActualizarLibro(LoginRequiredMixin, UpdateView):
-class ActualizarLibro(UpdateView):
+class ActualizarLibro(LoginRequiredMixin, PermissionRequiredMixin, UpdateView):
+    permission_required = 'biblio_hub.change_libro'
     form_class = fo.LibroForm
     model = mo.Libro
     template_name = 'biblio_hub/libro/formulario_libro.html'
     success_url = reverse_lazy('listado_libros')
 
 
-class DetalleLibro(DetailView):
+class DetalleLibro(LoginRequiredMixin, PermissionRequiredMixin, DetailView):
+    permission_required = 'biblio_hub.view_libro'
     model = mo.Libro
     template_name = 'biblio_hub/libro/detalle_libro.html'
 
 
-# class EliminarLibro(LoginRequiredMixin, DeleteView):
-class EliminarLibro(DeleteView):
+class EliminarLibro(LoginRequiredMixin, PermissionRequiredMixin, DeleteView):
+    permission_required = 'biblio_hub.delete_libro'
     model = mo.Libro
     template_name = 'biblio_hub/libro/eliminar_libro.html'
     success_url = reverse_lazy('listado_libros')

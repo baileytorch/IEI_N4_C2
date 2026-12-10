@@ -261,6 +261,29 @@ class FormularioAutor(forms.ModelForm):
         self.fields['nacionalidad'].empty_label = '-- Selecciona una opción --'
 
 
+class GeneroForm(forms.ModelForm):
+    class Meta:
+        model = mo.Genero
+        fields = [
+            'genero',
+            'descripcion'
+        ]
+        widgets = {
+            'genero': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Género Literario...',
+                    'type': 'text'
+                }),
+            'descripcion': forms.TextInput(
+                attrs={
+                    'class': 'form-control',
+                    'placeholder': 'Descripción...',
+                    'type': 'text'
+                })
+        }
+
+
 class SubGeneroForm(forms.ModelForm):
     class Meta:
         model = mo.SubGenero
